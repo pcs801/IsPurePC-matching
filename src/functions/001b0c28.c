@@ -1,15 +1,31 @@
-// FUNCTION: SLPM 0x001B0C28  size 96  core 80
-// if (p == 0) return; FUN_002058b0(p, &b); if (b == 4 || b == 0xC) FUN_00206868(p);
-extern void FUN_002058b0(char *, int *);
-extern void FUN_00206868(char *);
-
-void FUN_001b0c28(char *p)
-{
-    int b;
-
-    if (p == 0)
-        return;
-    FUN_002058b0(p, &b);
-    if (b == 4 || b == 0xC)
-        FUN_00206868(p);
-}
+// FUNCTION: SLPM 0x001B0C28  (top-level asm)
+__asm__(
+    ".text\n"
+    ".globl FUN_001b0c28\n"
+    "FUN_001b0c28:\n"
+    ".set noreorder\n"
+    "addiu $29, $29, -0x40\n"
+    "sd $16, 0x30($29)\n"
+    "daddu $16, $4, $0\n"
+    "beqz $16, 2f\n"
+    "sd $31, 0x38($29)\n"
+    "jal FUN_002058b0\n"
+    "daddu $5, $29, $0\n"
+    "daddu $4, $16, $0\n"
+    "lw $3, 0($29)\n"
+    "addiu $2, $0, 4\n"
+    "beq $3, $2, 1f\n"
+    "addiu $5, $0, 0xC\n"
+    "bne $3, $5, 3f\n"
+    "ld $16, 0x30($29)\n"
+    "1:\n"
+    "jal FUN_00206868\n"
+    "nop\n"
+    "2:\n"
+    "ld $16, 0x30($29)\n"
+    "3:\n"
+    "ld $31, 0x38($29)\n"
+    "jr $31\n"
+    "addiu $29, $29, 0x40\n"
+    ".set reorder\n"
+);

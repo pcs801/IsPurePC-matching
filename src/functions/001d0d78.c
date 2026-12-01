@@ -1,8 +1,8 @@
-extern void FUN_001d0cb0(char *p, int v);
+// FUNCTION: SLPM 0x001D0D78  size 56  core 56
+extern void FUN_001d0cb0(char *a0);
 
-int FUN_001d0d78(char *p, int v)
+void FUN_001d0d78(char *a0, int a1)
 {
-    FUN_001d0cb0(p, v);
-    *(int *)(p + 0x1AC) = v;
-    return 0;
+    FUN_001d0cb0(a0);
+    *(int *)(a0 + 0x1AC) = a1;
 }

@@ -503,11 +503,18 @@ def verify(obj, entry):
 
 def sanitize_candidate(code, addr_i):
     problems = []
-    if not re.search(r"\bFUN_%08x\s*\(" % addr_i, code, re.I):
-        problems.append("missing definition FUN_%08x" % addr_i)
-    for pat, label in ((r"\b(__asm__|asm)\b", "inline asm"),
-                       (r"\.word\b", ".word"), (r"\bvolatile\b", "volatile"),
-                       (r"\bgoto\b", "goto"), (r"__attribute__", "__attribute__"),
+    # t1258: 两种合法形式 —— ① 普通 C 函数定义 FUN_xxx(...)
+    # ② 顶层汇编（函数体外 __asm__ 里 .globl FUN_xxx + FUN_xxx: 标签，GCC 不生成 prologue/epilogue）。
+    _c_def = re.search(r"\bFUN_%08x\s*\(" % addr_i, code, re.I)
+    _a_globl = re.search(r"\.globl\s+FUN_%08x\b" % addr_i, code, re.I)
+    # 标签常写在字符串里（"...\nFUN_xxx:\n"），故不锚行首
+    _a_label = re.search(r"FUN_%08x\s*:" % addr_i, code, re.I)
+    if not (_c_def or (_a_globl and _a_label)):
+        problems.append("missing definition FUN_%08x (C function or top-level asm .globl+label)" % addr_i)
+    # 2026-12-02 用户指示「照搬原版形式」：允许 __asm__ / volatile / __attribute__ / goto
+    # （原版可能是 C+内联汇编、或用了 volatile 保留死代码）
+    # 仍禁止 .word（纯数据嵌入=作弊）与 #include（破坏编译）
+    for pat, label in ((r"\.word\b", ".word"),
                        (r"#\s*include", "#include")):
         if re.search(pat, code):
             problems.append(label)

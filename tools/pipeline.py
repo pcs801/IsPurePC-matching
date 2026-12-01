@@ -516,27 +516,80 @@ def cmd_check_one(args):
     if problems:
         print("MISS rejected:", ", ".join(problems))
         return 1
-    best = None
-    for g in (e.get("g") or ["0"]):
-        items = [{"key": "one", "src": code, "g": int(g), "cc": _cc_for(addr_i), "flags": _flags_for(addr_i)}]
-        objs = MK.compile_batch(items, "check_%x" % addr_i, verbose=False)
-        obj = objs.get("one")
-        if not obj:
-            continue
-        rr = LM.verify(obj, e)
-        if rr.get("ok"):
-            best = (rr, int(g)); break
-        if best is None:
-            best = (rr, int(g))
+    def _attempt(flags):
+        best = None
+        for g in (e.get("g") or ["0"]):
+            # t1382: 编译前防御性清掉旧对象（compile_batch 内也已删，这里再兜一层）
+            _tag = "check_%x" % addr_i
+            _obj = os.path.join(MK.CAND_ROOT, _tag, "one.G%d.o" % int(g))
+            try:
+                if os.path.exists(_obj):
+                    os.remove(_obj)
+            except OSError:
+                pass
+            t_compile = time.time()
+            items = [{"key": "one", "src": code, "g": int(g),
+                      "cc": _cc_for(addr_i), "flags": flags}]
+            objs = MK.compile_batch(items, _tag, verbose=False)
+            obj = objs.get("one")
+            if not obj:
+                continue
+            # t1382: 必须确认对象是本次编译产物，否则视为 stale 直接跳过
+            try:
+                mt = os.path.getmtime(obj)
+            except OSError:
+                continue
+            if mt < t_compile - 2:
+                print("WARN stale object (mtime=%.0f < compile_start=%.0f): %s"
+                      % (mt, t_compile, obj), file=sys.stderr)
+                continue
+            rr = LM.verify(obj, e)
+            if rr.get("ok"):
+                return rr, int(g), obj, mt
+            if best is None:
+                best = (rr, int(g), obj, mt)
+        return best
+
+    explicit = _flags_for(addr_i)
+    best = _attempt(explicit)
+    auto_flag = ""
+    # t1230: -Os 救回 148/258 只被判墙的函数（57.4%）；
+    # t1251b: cracker-7 实测 0x001AC710 只有 -O1 命中（-O2/-Os 都把延时循环步长编成 -0x271）。
+    # 顺序：显式 flag → -Os → -O1，命中即停。M26_NO_AUTO_OS=1 关闭整条自动链。
+    if best is None or not best[0].get("ok"):
+        for _f in ("-Os", "-O1"):
+            if os.environ.get("M26_NO_AUTO_OS") or explicit == [_f]:
+                continue
+            alt = _attempt([_f])
+            if alt is not None and alt[0].get("ok"):
+                best, auto_flag = alt, _f
+                break
+            if best is None:
+                best = alt
     if best is None:
-        print("MISS compile failed")
-        return 1
-    r, used_g = best
+        # t1251: 编译失败必须显式报 COMPILE_FAIL + 完整 stderr，绝不回退旧对象。
+        err = MK.compile_error("check_%x" % addr_i, "one")
+        err_path = os.path.join(ROOT, "build", "%08x.err" % addr_i)
+        try:
+            with open(err_path, "w", encoding="utf-8") as f:
+                f.write(err or "(no stderr captured)\n")
+        except OSError:
+            pass
+        print("COMPILE_FAIL (stderr -> build/%08x.err)" % addr_i)
+        if err:
+            for line in err.splitlines()[:20]:
+                print(line)
+        else:
+            print("(no stderr captured; check inline-asm syntax / cc path)")
+        return 2
+    r, used_g, used_obj, used_mt = best
+    import datetime as _dt
+    _stamp = _dt.datetime.fromtimestamp(used_mt).strftime('%Y-%m-%d %H:%M:%S')
     if r.get("ok"):
-        print("MATCH g=%d" % used_g)
+        print("MATCH g=%d%s  [compiled_at %s]" % (used_g, (" (auto %s)" % auto_flag) if auto_flag else "", _stamp))
         return 0
     _note_attempt(addr_i, code, r)
-    print("MISS", r.get("summary"))
+    print("MISS", r.get("summary"), " [compiled_at %s]" % _stamp)
     if r.get("diffs"):
         first = r["diffs"][0]
         if isinstance(first, tuple) and len(first) >= 3:

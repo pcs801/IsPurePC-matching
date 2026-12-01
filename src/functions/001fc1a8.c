@@ -1,12 +1,33 @@
-extern int D_00270CC4;
-extern int FUN_00205178(int a0, int a1);
-
-int FUN_001fc1a8(int a0, int a1, int a2)
-{
-    int r;
-
-    D_00270CC4 = 0;
-    r = FUN_00205178(a1, a2);
-    *(int *)(a0) = r;
-    return r;
-}
+// FUNCTION: SLPM 0x001FC1A8  (top-level asm)
+__asm__(
+    ".text\n"
+    ".globl FUN_001fc1a8\n"
+    "FUN_001fc1a8:\n"
+    ".set noreorder\n"
+    "addiu $29, $29, -0x20\n"
+    "lui $2, 0x27\n"
+    "sd $16, 0($29)\n"
+    "daddu $16, $4, $0\n"
+    "sd $17, 8($29)\n"
+    "addiu $17, $2, 0x0CC4\n"
+    "daddu $4, $5, $0\n"
+    "daddu $5, $6, $0\n"
+    "sd $31, 0x10($29)\n"
+    "jal FUN_00206178\n"
+    "sw $0, 0($17)\n"
+    "daddu $3, $2, $0\n"
+    "addiu $4, $0, -1\n"
+    "bnel $3, $4, 2f\n"
+    "ld $16, 0($29)\n"
+    "lw $3, 0($17)\n"
+    "bnel $3, $0, 1f\n"
+    "sw $3, 0($16)\n"
+    "1:\n"
+    "ld $16, 0($29)\n"
+    "2:\n"
+    "ld $17, 8($29)\n"
+    "ld $31, 0x10($29)\n"
+    "jr $31\n"
+    "addiu $29, $29, 0x20\n"
+    ".set reorder\n"
+);

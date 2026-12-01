@@ -1,9 +1,11 @@
-// FUNCTION: SLPM 0x001EAB38  size 32  core 32
-extern void FUN_001f3dc8(char *);
-int FUN_001eab38(char *p)
+// FUNCTION: SLPM 0x001EAB38  size 40  core 40
+extern void FUN_001f3dc8(int a0);
+
+int FUN_001eab38(char *a0)
 {
-    do {
-        FUN_001f3dc8((char *)(*(int *)(p + 0x40)) + 0x68);
-    } while (0);
+    int v;
+
+    v = *(int *)(a0 + 0x40);
+    FUN_001f3dc8(v + 0x68);
     return 1;
 }

@@ -4,14 +4,14 @@
 // addresses the counter absolutely (lui v0,0x25 / sw zero,0x66d4(v0)) while a scalar
 // declaration goes gp-relative under -G8.
 extern char D_02566D4[];
-extern char D_0870128[];
+extern char D_870128[];
 extern void FUN_001fbb84(char *, int, int);
 
 int FUN_0020aa10(void)
 {
     char *p;
 
-    p = D_0870128;
+    p = D_870128;
     *(int *)D_02566D4 = 0;
     FUN_001fbb84(p, 0, 4);
     return 0;

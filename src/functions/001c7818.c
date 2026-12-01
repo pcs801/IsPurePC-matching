@@ -1,15 +1,11 @@
-// FUNCTION: SLPM 0x001C7818  size 64  core 56
-extern char D_00237790[];
-extern char D_00237798[];
-extern char D_00268F50[];
-extern void FUN_001b2390(char *);
+extern int D_00248868;
+extern int D_00248870;
+extern char D_00278F50[];
+extern int FUN_001b2390(char *a0);
 
 int FUN_001c7818(void)
 {
-    if (*(int *)D_00237790 == 1) {
-        if (*(int *)D_00237798 <= 0)
-            return 0;
-    }
-    FUN_001b2390(D_00268F50);
+    if (D_00248870 == 1 && D_00248868 > 0)
+        FUN_001b2390(D_00278F50);
     return 0;
 }

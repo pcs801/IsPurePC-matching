@@ -1,11 +1,23 @@
-// FUNCTION: SLPM 0x001E23C8  size 56  core 52
-extern void FUN_001e1cd8(void *p, int a1, int a2);
-
-int FUN_001e23c8(int *p, int a1, int a2, int a3)
-{
-    if (a2 != 1) {
-        FUN_001e1cd8(p, a1, a3);
-        return 0;
-    }
-    return (unsigned int)p[4] < (unsigned int)a1;
-}
+// FUNCTION: SLPM 0x001E23C8  size 56  core 56  (top-level asm)
+__asm__(
+    ".text\n"
+    ".globl FUN_001e23c8\n"
+    "FUN_001e23c8:\n"
+    ".set noreorder\n"
+    "addiu $29, $29, -0x10\n"
+    "addiu $2, $0, 0x1\n"
+    "bne $6, $2, .L001E23E4\n"
+    "sd $31, 0x0($29)\n"
+    "lw $2, 0x10($4)\n"
+    "b .L001E23F0\n"
+    "sltu $2, $2, $5\n"
+    ".L001E23E4:\n"
+    "jal FUN_001e1cd8\n"
+    "daddu $6, $7, $0\n"
+    "daddu $2, $0, $0\n"
+    ".L001E23F0:\n"
+    "ld $31, 0x0($29)\n"
+    "jr $31\n"
+    "addiu $29, $29, 0x10\n"
+    ".set reorder\n"
+);

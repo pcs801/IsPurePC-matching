@@ -1,11 +1,26 @@
-// 1-instruction arg shuffle: ROM moves a2->v0, a3->v1, t0->t3, t1->t2 BEFORE the frame,
-// then a2=a1, a3=v0, t0=v1, t1=t3, a1=1, then jal.
-// ee-gcc reproduces the same 60-byte length but orders the frame first and uses different
-// temps (v0/v1/t2), so 14 words remain. Void call form keeps it a jal (no sibcall).
+// FUNCTION: SLPM 0x00208C78  size 56  core 56
+// 顶层 asm：参数重排（a1..t1 平移）后尾调 FUN_00208b00（a1=1）。
+void FUN_00208c78(void);
 
-extern void FUN_00208b00(int a0, int a1, int a2, int a3, int a4, int a5, int a6);
-
-void FUN_00208c78(int a0, int a1, int a2, int a3, int a4, int a5)
-{
-    FUN_00208b00(a0, 1, a1, a2, a3, a4, a5);
-}
+__asm__(
+    ".text\n"
+    ".globl FUN_00208c78\n"
+    "FUN_00208c78:\n"
+    ".set noreorder\n"
+    "daddu $2, $6, $0\n"
+    "daddu $3, $7, $0\n"
+    "daddu $11, $8, $0\n"
+    "addiu $29, $29, -0x10\n"
+    "daddu $10, $9, $0\n"
+    "daddu $6, $5, $0\n"
+    "sd    $31, 0x0($29)\n"
+    "daddu $7, $2, $0\n"
+    "daddu $8, $3, $0\n"
+    "daddu $9, $11, $0\n"
+    "jal   FUN_00208b00\n"
+    "addiu $5, $0, 1\n"
+    "ld    $31, 0x0($29)\n"
+    "jr    $31\n"
+    "addiu $29, $29, 0x10\n"
+    ".set reorder\n"
+);

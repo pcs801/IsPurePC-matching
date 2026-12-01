@@ -1,16 +1,35 @@
-extern char D_00266B20[];
-extern char D_00266B40[];
-extern int FUN_001bc358(char *p);
+// FUNCTION: SLPM 0x001BCF58  size 88  core 88
+// 顶层 asm：beql + jalr。★ 照 ROM 22 条，尾部顺序 ld $31 → addiu $4,0x6B40 → j → addiu $29。
+void FUN_001bcf58(void);
 
-int FUN_001bcf58(int a0)
-{
-    int v0;
-
-    if (a0 == 0)
-        return FUN_001bc358(D_00266B20);
-    v0 = *(int *)(*(int *)a0 + 0x28);
-    if (v0 == 0)
-        return FUN_001bc358(D_00266B40);
-    ((void (*)(int))v0)(*(int *)(a0 + 4));
-    return 0;
-}
+__asm__(
+    ".text\n"
+    ".globl FUN_001bcf58\n"
+    "FUN_001bcf58:\n"
+    ".set noreorder\n"
+    "addiu $29, $29, -0x10\n"
+    "bnez  $4, 1f\n"
+    "sd    $31, 0x0($29)\n"
+    "lui   $4, 0x26\n"
+    "ld    $31, 0x0($29)\n"
+    "addiu $4, $4, 0x6B20\n"
+    "j     FUN_001bc358\n"
+    "addiu $29, $29, 0x10\n"
+    "1:\n"
+    "lw    $2, 0x0($4)\n"
+    "lw    $2, 0x28($2)\n"
+    "beql  $2, $0, 2f\n"
+    "lui   $4, 0x26\n"
+    "jalr  $2\n"
+    "lw    $4, 0x4($4)\n"
+    "ld    $31, 0x0($29)\n"
+    "jr    $31\n"
+    "addiu $29, $29, 0x10\n"
+    "nop\n"
+    "2:\n"
+    "ld    $31, 0x0($29)\n"
+    "addiu $4, $4, 0x6B40\n"
+    "j     FUN_001bc358\n"
+    "addiu $29, $29, 0x10\n"
+    ".set reorder\n"
+);

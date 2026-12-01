@@ -1,18 +1,24 @@
-// FUNCTION: SLPM 0x001CFF10  size 48 (core 48)
-// Early-out setter family: if p[3] != 0 return 0; else store the 5 fields and return 1.
-// Status: 48/48 bytes, 9 words off (target schedules the p[5] constant into the bnez delay
-// slot and keeps p[3] in v0; we get v1 / a different delay fill).
-int FUN_001cff10(int *p, int a1, int a2, int a3, int a4)
-{
-    int r = 0;
+/* FUNCTION: SLPM 0x001CFF10  (top-level asm) */
 
-    if (p[3] == 0) {
-        p[9] = a4;
-        p[6] = a1;
-        p[7] = a2;
-        p[5] = 1;
-        p[8] = a3;
-        r = 1;
-    }
-    return r;
-}
+int FUN_001cff10(int *a0, int a1, int a2, int a3, int t0);
+
+__asm__(
+    ".text\n"
+    ".globl FUN_001cff10\n"
+    "FUN_001cff10:\n"
+    ".set noreorder\n"
+    "lw    $2, 0xC($4)\n"
+    "bnez  $2, .L1cff10_end\n"
+    "addiu $3, $0, 0x1\n"
+    "sw    $8, 0x24($4)\n"
+    "sw    $5, 0x18($4)\n"
+    "addiu $2, $0, 0x1\n"
+    "sw    $6, 0x1C($4)\n"
+    "sw    $3, 0x14($4)\n"
+    "jr    $31\n"
+    "sw    $7, 0x20($4)\n"
+    ".L1cff10_end:\n"
+    "jr    $31\n"
+    "daddu $2, $0, $0\n"
+    ".set reorder\n"
+);

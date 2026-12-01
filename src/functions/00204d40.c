@@ -1,12 +1,33 @@
-extern int D_00270CC4;
-extern int FUN_00204f68(int a0, int a1, int a2);
-
-int FUN_00204d40(int a0, int a1, int a2, int a3)
-{
-    int r;
-
-    D_00270CC4 = 0;
-    r = FUN_00204f68(a1, a2, a3);
-    *(int *)(a0) = r;
-    return r;
-}
+// FUNCTION: SLPM 0x00204D40  (top-level asm)
+__asm__(
+    ".text\n"
+    ".globl FUN_00204d40\n"
+    "FUN_00204d40:\n"
+    ".set noreorder\n"
+    "addiu $29, $29, -0x20\n"
+    "lui $2, 0x27\n"
+    "sd $16, 0($29)\n"
+    "daddu $16, $4, $0\n"
+    "sd $17, 8($29)\n"
+    "addiu $17, $2, 0x0CC4\n"
+    "daddu $4, $5, $0\n"
+    "daddu $5, $6, $0\n"
+    "daddu $6, $7, $0\n"
+    "sd $31, 0x10($29)\n"
+    "jal FUN_00205f68\n"
+    "sw $0, 0($17)\n"
+    "daddu $3, $2, $0\n"
+    "addiu $4, $0, -1\n"
+    "bne $3, $4, 2f\n"
+    "daddu $2, $3, $0\n"
+    "lw $3, 0($17)\n"
+    "bnel $3, $0, 2f\n"
+    "sw $3, 0($16)\n"
+    "2:\n"
+    "ld $16, 0($29)\n"
+    "ld $17, 8($29)\n"
+    "ld $31, 0x10($29)\n"
+    "jr $31\n"
+    "addiu $29, $29, 0x20\n"
+    ".set reorder\n"
+);

@@ -1,7 +1,23 @@
-extern void FUN_001b2390(char *p);
-extern char D_00265C10[];
-
-void FUN_001b2758(void)
-{
-    FUN_001b2390(D_00265C10);
-}
+// FUNCTION: SLPM 0x001B2758  (top-level asm)
+__asm__(
+    ".text\n"
+    ".globl FUN_001b2758\n"
+    "FUN_001b2758:\n"
+    ".set noreorder\n"
+    "lui $4, 0x26\n"
+    "addiu $29, $29, -0x10\n"
+    "sd $31, 0($29)\n"
+    "jal FUN_001b2390\n"
+    "addiu $4, $4, 0x5C10\n"
+    "nop\n"
+    "1:\n"
+    "nop\n"
+    "nop\n"
+    "nop\n"
+    "nop\n"
+    "nop\n"
+    "b 1b\n"
+    "nop\n"
+    "nop\n"
+    ".set reorder\n"
+);

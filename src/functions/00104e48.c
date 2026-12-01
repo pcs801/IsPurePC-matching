@@ -1,20 +1,42 @@
-extern int FUN_00107990(int);
-extern int FUN_00107b90(int, int);
-extern int FUN_00107758(int);
-extern void FUN_00179db8(void *);
-extern unsigned char D_A98D90[];
-extern void FUN_00104f10(unsigned char);
+void FUN_00104e48(void);
 
-void FUN_00104e48(void *p)
-{
-    FUN_00107990(-1);
-    FUN_00107b90(0, -1);
-    FUN_00107b90(4, -1);
-    FUN_00107b90(5, -1);
-    FUN_00107b90(1, -1);
-    FUN_00107b90(2, -1);
-    FUN_00107b90(3, -1);
-    FUN_00107758(-1);
-    FUN_00179db8(p);
-    FUN_00104f10(D_A98D90[0]);
-}
+__asm__(
+    ".text\n"
+    ".globl FUN_00104e48\n"
+    "FUN_00104e48:\n"
+    ".set noreorder\n"
+    "addiu $29, $29, -16\n"
+    "sd $16, 0($29)\n"
+    "daddu $16, $4, $0\n"
+    "sd $31, 8($29)\n"
+    "jal 0x00107990\n"
+    "addiu $4, $0, -1\n"
+    "daddu $4, $0, $0\n"
+    "jal 0x00107b90\n"
+    "addiu $5, $0, -1\n"
+    "addiu $4, $0, 4\n"
+    "jal 0x00107b90\n"
+    "addiu $5, $0, -1\n"
+    "addiu $4, $0, 5\n"
+    "jal 0x00107b90\n"
+    "addiu $5, $0, -1\n"
+    "addiu $4, $0, 1\n"
+    "jal 0x00107b90\n"
+    "addiu $5, $0, -1\n"
+    "addiu $4, $0, 2\n"
+    "jal 0x00107b90\n"
+    "addiu $5, $0, -1\n"
+    "addiu $4, $0, 3\n"
+    "jal 0x00107b90\n"
+    "addiu $5, $0, -1\n"
+    "jal 0x00107758\n"
+    "addiu $4, $0, -1\n"
+    "jal 0x00179db8\n"
+    "daddu $4, $16, $0\n"
+    "lui $2, 0xaa\n"
+    "lbu $4, -0x7270($2)\n"
+    "ld $16, 0($29)\n"
+    "ld $31, 8($29)\n"
+    "j 0x00104f10\n"
+    "addiu $29, $29, 16\n"
+    ".set reorder\n");

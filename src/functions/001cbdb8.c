@@ -1,18 +1,17 @@
-// FUNCTION: SLPM 0x001CBDB8  size 96  core 88  (splat merged two functions)
-//  0x1CBDB8: if (p == 0) return; FUN_001ce988(); FUN_001fbb84(p, 0, 0x30);
-//  0x1CBE08: return *(signed char*)(p+1);
-extern void FUN_001ce988(void);
-extern void FUN_001fbb84(char *, int, int);
+extern int FUN_1ce988(void);
+extern int FUN_1fbb84(int a0, int a1, int a2);
+extern int FUN_1ce9a0(void);
 
-void FUN_001cbdb8(char *p)
+void FUN_001cbdb8(int s0)
 {
-    if (p == 0)
+    if (s0 == 0)
         return;
-    FUN_001ce988();
-    FUN_001fbb84(p, 0, 0x30);
+    FUN_1ce988();
+    FUN_1fbb84(s0, 0, 0x30);
+    FUN_1ce9a0();
 }
 
-int FUN_001cbe08(char *p)
+int FUN_001cbe08(int a0)
 {
-    return *(signed char *)(p + 1);
+    return *(signed char *)(a0 + 1);
 }

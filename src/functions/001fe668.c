@@ -1,12 +1,28 @@
-extern int FUN_00202e38(int a0);
-
-int FUN_001fe668(int a0, int a1)
-{
-    if (*(int *)(a1 + 8) != 0) {
-        FUN_00202e38(a0);
-        *(int *)(a1 + 4) = 0;
-        return 1;
-    }
-    *(int *)(a1 + 4) = 0;
-    return 0;
-}
+// FUNCTION: SLPM 0x001FE668  size 72  core 72  (top-level asm)
+__asm__(
+    ".text\n"
+    ".globl FUN_001fe668\n"
+    "FUN_001fe668:\n"
+    ".set noreorder\n"
+    "addiu $29, $29, -0x10\n"
+    "sd $16, 0x0($29)\n"
+    "daddu $16, $5, $0\n"
+    "sd $31, 0x8($29)\n"
+    "lw $2, 0x8($16)\n"
+    "bnez $2, .L001FE690\n"
+    "daddu $2, $0, $0\n"
+    "b .L001FE6A0\n"
+    "sw $0, 0x4($16)\n"
+    "nop\n"
+    ".L001FE690:\n"
+    "jal FUN_00202e38\n"
+    "nop\n"
+    "sw $0, 0x4($16)\n"
+    "sw $0, 0x8($16)\n"
+    ".L001FE6A0:\n"
+    "ld $16, 0x0($29)\n"
+    "ld $31, 0x8($29)\n"
+    "jr $31\n"
+    "addiu $29, $29, 0x10\n"
+    ".set reorder\n"
+);

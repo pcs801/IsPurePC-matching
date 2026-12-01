@@ -1,6 +1,7 @@
-int FUN_00112b50(char *p)
+// FUNCTION: SLPM 0x00112B50  size 56  core 56
+int FUN_00112b50(int *p)
 {
-    if (*(int *)(p + 0xC) == *(int *)(p + 0x10))
+    if (p[3] == p[4])
         return 0;
-    return *(int *)p + *(int *)(p + 8) * 0x195000;
+    return p[0] + p[2] * 0x195000;
 }

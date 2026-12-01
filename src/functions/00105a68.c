@@ -1,19 +1,44 @@
-extern int D_D6E8D0[];
-extern int FUN_001fbe00(void);
+void FUN_00105a68(void);
 
-void FUN_00105a68(void)
-{
-    unsigned int n;
-    unsigned int i;
-
-    n = *(unsigned int *)0x10000000;
-    n += D_D6E8D0[4];
-    n += D_D6E8D0[5];
-    n += D_D6E8D0[6];
-    n += D_D6E8D0[7];
-    n += D_D6E8D0[8];
-    n += D_D6E8D0[9];
-    n &= 0xFFFF;
-    for (i = 0; i < n; i++)
-        FUN_001fbe00();
-}
+__asm__(
+    ".text\n"
+    ".globl FUN_00105a68\n"
+    "FUN_00105a68:\n"
+    ".set noreorder\n"
+    "addiu $29, $29, -32\n"
+    "lui $2, 0xd7\n"
+    "sd $17, 8($29)\n"
+    "daddu $17, $0, $0\n"
+    "sd $16, 0($29)\n"
+    "addiu $2, $2, -0x1730\n"
+    "sd $31, 0x10($29)\n"
+    "lui $3, 0x1000\n"
+    "lw $16, 0($3)\n"
+    "lw $4, 0x10($2)\n"
+    "lw $3, 0x14($2)\n"
+    "addu $16, $16, $4\n"
+    "lw $4, 0x1C($2)\n"
+    "lw $5, 0x18($2)\n"
+    "addu $16, $16, $3\n"
+    "lw $6, 0x20($2)\n"
+    "addu $16, $16, $5\n"
+    "lw $3, 0x24($2)\n"
+    "addu $16, $16, $4\n"
+    "addu $16, $16, $6\n"
+    "addu $16, $16, $3\n"
+    "andi $16, $16, 0xffff\n"
+    "beql $16, $0, 1f\n"
+    "ld $16, 0($29)\n"
+    "2:\n"
+    "jal 0x001fbe00\n"
+    "addiu $17, $17, 1\n"
+    "sltu $3, $17, $16\n"
+    "bne $3, $0, 2b\n"
+    "nop\n"
+    "ld $16, 0($29)\n"
+    "1:\n"
+    "ld $17, 8($29)\n"
+    "ld $31, 0x10($29)\n"
+    "jr $31\n"
+    "addiu $29, $29, 32\n"
+    ".set reorder\n");

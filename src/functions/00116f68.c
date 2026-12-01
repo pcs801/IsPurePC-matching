@@ -1,17 +1,13 @@
-// FUNCTION: SLPM 0x00116F68  size 48  (MISS 52/48, 4 words)
-// ROM: addiu sp ; v0=*(gp-0x6D44) ; sd ra ; a0<<=2 ; a0+=v0 ; jal FUN_0019d8d8 (a0=*(int*)(a0+0x444)) ;
-//      v1=3 ; ld ra ; sb v1,0xD(v0) ; j FUN_00117738 ; addiu sp
-// 4 bytes too long: ee-gcc materialises an extra register copy before the sb.
-
+// FUNCTION: SLPM 0x00116F68  size 48  core 48
+// 按索引取表项（D_00270CAC + 0x444 + i*4）交给 FUN_0019d8d8，把返回值 +0xD 置 3，再尾调 FUN_00117738。
 extern char *D_00270CAC;
-extern char *FUN_0019d8d8(int a0);
-extern int FUN_00117738(char *p);
+extern int FUN_0019d8d8(int a0);
+extern void FUN_00117738(void);
 
-int FUN_00116f68(int idx)
+void FUN_00116f68(int i)
 {
-    char *p;
+    char *p = (char *)FUN_0019d8d8(*(int *)(D_00270CAC + 0x444 + i * 4));
 
-    p = FUN_0019d8d8(*(int *)(D_00270CAC + idx * 4 + 0x444));
     p[0xD] = 3;
-    return FUN_00117738(p);
+    FUN_00117738();
 }

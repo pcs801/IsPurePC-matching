@@ -1,13 +1,15 @@
+// FUNCTION: SLPM 0x001C3F98  size 64  core 64
 extern char D_00268438[];
-extern int FUN_001c4708(char *p);
+extern void FUN_001c4708(char *a0);
 
-int FUN_001c3f98(int a0, int a1)
+void FUN_001c3f98(char *p, int v)
 {
-    if (a0 == 0)
-        return FUN_001c4708(D_00268438);
-    if (a1 != 1)
-        *(char *)(a0 + 4) = 0;
+    if (p == 0) {
+        FUN_001c4708(D_00268438);
+        return;
+    }
+    if (v == 1)
+        p[4] = v;
     else
-        *(char *)(a0 + 4) = a1;
-    return 0;
+        p[4] = 0;
 }

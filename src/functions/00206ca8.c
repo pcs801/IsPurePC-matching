@@ -1,13 +1,11 @@
-// FUNCTION: SLPM 0x00206CA8
-void FUN_00206ca8(char *p)
+void FUN_00206ca8(int a0)
 {
-    int a = *(int *)(p + 4);
-    int i = *(int *)(p + 0xC);
-    int n = *(int *)p;
+    int cur;
 
-    *(int *)(p + 4) = a + 1;
-    i = i + 1;
-    *(int *)(p + 0xC) = i;
-    if (i == (int)(p + n + 0x10))
-        *(int *)(p + 0xC) = (int)(p + 0x10);
+    *(int *)(a0 + 4) = *(int *)(a0 + 4) + 1;
+    cur = *(int *)(a0 + 0xC) + 1;
+    *(int *)(a0 + 0xC) = cur;
+    if (cur != a0 + 0x10 + *(int *)a0)
+        return;
+    *(int *)(a0 + 0xC) = a0 + 0x10;
 }

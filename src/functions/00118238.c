@@ -1,13 +1,13 @@
-extern int FUN_00118020(int a0);
-extern void FUN_00117dc0(void *p);
+// FUNCTION: SLPM 0x00118238
+extern int FUN_00118020(int idx);
+extern int FUN_00117dc0(char *p);
 
 int FUN_00118238(char *p)
 {
-    int *q = *(int **)(p + 68);
-    int n = FUN_00118020(*(unsigned char *)*(int *)((char *)q + 8));
-    int *q2 = *(int **)(p + 68);
+    int d;
 
-    q2[2] = q2[2] + n;
+    d = FUN_00118020(*(unsigned char *)(*(int *)(*(int *)(p + 0x44) + 8)));
+    *(int *)(*(int *)(p + 0x44) + 8) = *(int *)(*(int *)(p + 0x44) + 8) + d;
     FUN_00117dc0(p);
     return 0;
 }

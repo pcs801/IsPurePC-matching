@@ -1,0 +1,26 @@
+void FUN_0020a730(char *a0, int *a1);
+
+__asm__(
+    ".text\n"
+    ".globl FUN_0020a730\n"
+    "FUN_0020a730:\n"
+    ".set noreorder\n"
+    "addiu $29, $29, -32\n"
+    "lw $3, 0($5)\n"
+    "sd $31, 0x10($29)\n"
+    "beq $3, $0, 1f\n"
+    "sd $16, 0($29)\n"
+    "lui $2, 0x87\n"
+    "move $16, $28\n"
+    "lw $28, 0x1C0($2)\n"
+    "jalr $3\n"
+    "lw $4, 4($5)\n"
+    "move $28, $16\n"
+    "1:\n"
+    "sync\n"
+    "ei\n"
+    "ld $31, 0x10($29)\n"
+    "ld $16, 0($29)\n"
+    "jr $31\n"
+    "addiu $29, $29, 32\n"
+    ".set reorder\n");

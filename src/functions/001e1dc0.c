@@ -1,8 +1,20 @@
-// FUNCTION: SLPM 0x001E1DC0  size 40  core 40
-extern int D_00249E50[10];
-int FUN_001e1dc0(int i)
-{
-    if ((unsigned int)i >= 10)
-        return 0;
-    return D_00249E50[i];
-}
+void FUN_001e1dc0(void);
+
+__asm__(
+    ".text\n"
+    ".globl FUN_001e1dc0\n"
+    "FUN_001e1dc0:\n"
+    ".set noreorder\n"
+    "sltiu $2, $4, 10\n"
+    "beqz $2, 1f\n"
+    "lui $2, 0x25\n"
+    "sll $3, $4, 2\n"
+    "addiu $2, $2, -25008\n"
+    "addu $3, $3, $2\n"
+    "jr $31\n"
+    "lw $2, 0($3)\n"
+    "1:\n"
+    "jr $31\n"
+    "daddu $2, $0, $0\n"
+    ".set reorder\n");
+

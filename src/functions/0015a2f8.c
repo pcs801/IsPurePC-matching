@@ -1,20 +1,32 @@
-// FUNCTION: SLPM 0x0015a2f8  size 88  core 88  -G8
-extern int D_00270BD8;
-extern int D_00270C54;
-extern int FUN_001598e0(void);
-extern void FUN_0014ca40(void);
+void FUN_0015a2f8(char *p);
 
-int FUN_0015a2f8(char *p)
-{
-    int r;
-
-    D_00270BD8 = *(int *)(p + 0x44);
-    r = FUN_001598e0();
-    if (r != 2) {
-        D_00270C54 = 3;
-    } else {
-        FUN_0014ca40();
-        D_00270C54 = 1;
-    }
-    return r;
-}
+__asm__(
+    ".text\n"
+    ".globl FUN_0015a2f8\n"
+    "FUN_0015a2f8:\n"
+    ".set noreorder\n"
+    "addiu $29, $29, -16\n"
+    "sd $16, 0($29)\n"
+    "sd $31, 8($29)\n"
+    "lw $2, 0x44($4)\n"
+    "jal 0x001598e0\n"
+    "sw $2, -0x6E18($28)\n"
+    "daddu $16, $2, $0\n"
+    "addiu $2, $0, 2\n"
+    "bnel $16, $2, 1f\n"
+    "addiu $2, $0, 3\n"
+    "jal 0x0014ca40\n"
+    "nop\n"
+    "addiu $3, $0, 1\n"
+    "beq $0, $0, 2f\n"
+    "sw $3, -0x6D9C($28)\n"
+    "nop\n"
+    "1:\n"
+    "sw $2, -0x6D9C($28)\n"
+    "2:\n"
+    "daddu $2, $16, $0\n"
+    "ld $16, 0($29)\n"
+    "ld $31, 8($29)\n"
+    "jr $31\n"
+    "addiu $29, $29, 16\n"
+    ".set reorder\n");

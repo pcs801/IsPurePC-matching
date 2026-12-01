@@ -1,15 +1,13 @@
-extern void FUN_001d45c8(char *p);
-extern void FUN_001d4448(char *p);
-extern void FUN_001d42b0(char *p);
-
-void FUN_001d4770(char *p)
+// FUNCTION: SLPM 0x001D4770  size 64  core 64  (framed tail-dispatch on signed half at +0x9C)
+extern int FUN_001d45c8(char *a0);
+extern int FUN_001d4448(char *a0);
+extern int FUN_001d42b0(char *a0);
+int FUN_001d4770(char *a0)
 {
-    short v = *(short *)(p + 0x9C);
-
-    if (v == 2)
-        FUN_001d45c8(p);
-    else if (v == 1)
-        FUN_001d4448(p);
+    if (*(short *)(a0 + 0x9C) == 2)
+        return FUN_001d45c8(a0);
+    else if (*(short *)(a0 + 0x9C) == 1)
+        return FUN_001d4448(a0);
     else
-        FUN_001d42b0(p);
+        return FUN_001d42b0(a0);
 }

@@ -1,3 +1,4 @@
+// FUNCTION: SLPM 0x00183AE0  (MISS，仅差 word5：bnel vs bne)
 extern int FUN_0017f298(int a0);
 extern int FUN_00183300(int a0, int a1);
 

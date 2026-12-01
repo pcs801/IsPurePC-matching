@@ -1,8 +1,28 @@
-extern int FUN_001a9ed0(int a0, int a1, char *a2, int a3, int a4);
+/* FUNCTION: SLPM 0x001AAF20  frame-wall (top-level asm) */
+extern void FUN_001a9ed0(int a0, int a1, int a2, int a3, int t0);
+int FUN_001aaf20(int a0, int a1);
 
-int FUN_001aaf20(int a0, char *p)
-{
-    if (FUN_001a9ed0(a0, 30, p, 0, 4) >= 0)
-        return *(int *)p;
-    return -542;
-}
+__asm__(
+    ".text\n"
+    ".globl FUN_001aaf20\n"
+    "FUN_001aaf20:\n"
+    ".set noreorder\n"
+    "addiu $29, $29, -0x20\n"
+    "daddu $7, $0, $0\n"
+    "sd    $16, 0($29)\n"
+    "addiu $8, $0, 0x4\n"
+    "daddu $16, $5, $0\n"
+    "sd    $31, 0x10($29)\n"
+    "addiu $5, $0, 0x1E\n"
+    "jal   FUN_001a9ed0\n"
+    "daddu $6, $16, $0\n"
+    "bgezl $2, .L_0x1E\n"
+    "lw    $2, 0($16)\n"
+    "addiu $2, $0, -0x21E\n"
+    ".L_0x1E:\n"
+    "ld    $31, 0x10($29)\n"
+    "ld    $16, 0($29)\n"
+    "jr    $31\n"
+    "addiu $29, $29, 0x20\n"
+    ".set reorder\n"
+);

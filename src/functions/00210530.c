@@ -1,13 +1,31 @@
-// FUNCTION: SLPM 0x00210530  size 80  core 80
-extern int D_00257688[];
+void FUN_00210530(char *a0, int *a1);
 
-int FUN_00210530(int *a0, int *a1)
-{
-    if (D_00257688[2] < 0)
-        return 0x80008001;
-    if (a0 != 0)
-        *a0 = D_00257688[4];
-    if (a1 != 0)
-        *a1 = 0x80 - D_00257688[4];
-    return 0;
-}
+__asm__(
+    ".text\n"
+    ".globl FUN_00210530\n"
+    "FUN_00210530:\n"
+    ".set noreorder\n"
+    "lui $2, 0x25\n"
+    "addiu $3, $2, 0x7688\n"
+    "lw $2, 8($3)\n"
+    "bgez $2, 1f\n"
+    "nop\n"
+    "lui $2, 0x8000\n"
+    "jr $31\n"
+    "ori $2, $2, 0x8001\n"
+    "1:\n"
+    "beq $4, $0, 2f\n"
+    "nop\n"
+    "lw $2, 0x10($3)\n"
+    "sw $2, 0($4)\n"
+    "2:\n"
+    "beq $5, $0, 3f\n"
+    "nop\n"
+    "lw $3, 0x10($3)\n"
+    "addiu $2, $0, 0x80\n"
+    "subu $2, $2, $3\n"
+    "sw $2, 0($5)\n"
+    "3:\n"
+    "jr $31\n"
+    "daddu $2, $0, $0\n"
+    ".set reorder\n");

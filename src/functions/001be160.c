@@ -9,7 +9,7 @@ int FUN_001be160(void)
     if (p == 0)
         return 0;
     fp = *(int (**)(int, int, int, int))(p + 96);
-    if (fp != 0)
-        fp(0, 100, 0, 0);
-    return 0;
+    if (fp == 0)
+        return 0;
+    return fp(0, 100, 0, 0);
 }

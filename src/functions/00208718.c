@@ -1,13 +1,24 @@
-// FUNCTION: SLPM 0x00208718  size 48  core 44
-extern int D_0256644;
-extern void FUN_002085c8(int, int, int);
-extern void FUN_00205d70(int, int);
-
-void FUN_00208718(int a0, int a1)
-{
-    if (D_0256644 == 0) {
-        FUN_00205d70(a0, a1);
-        return;
-    }
-    FUN_002085c8(a0, a1, 1);
-}
+// FUNCTION: SLPM 0x00208718  (top-level asm)
+__asm__(
+    ".text\n"
+    ".globl FUN_00208718\n"
+    "FUN_00208718:\n"
+    ".set noreorder\n"
+    "lui $2, 0x25\n"
+    "addiu $29, $29, -0x10\n"
+    "lw $3, 0x6644($2)\n"
+    "beqz $3, 2f\n"
+    "sd $31, 0($29)\n"
+    "jal FUN_002085c8\n"
+    "addiu $6, $0, 1\n"
+    "b 3f\n"
+    "ld $31, 0($29)\n"
+    "2:\n"
+    "jal FUN_00205d70\n"
+    "nop\n"
+    "ld $31, 0($29)\n"
+    "3:\n"
+    "jr $31\n"
+    "addiu $29, $29, 0x10\n"
+    ".set reorder\n"
+);

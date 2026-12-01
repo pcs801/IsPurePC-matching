@@ -1,13 +1,25 @@
-extern void FUN_001d20a8(int v);
-extern void FUN_001fbb84(char *p, int a1, int a2);
+void FUN_001d0c70(unsigned int a0);
 
-void FUN_001d0c70(char *p)
-{
-    int v = *(int *)(p + 0x1B0);
-
-    if (v != 0) {
-        FUN_001d20a8(v);
-        *(int *)(p + 0x1B0) = 0;
-    }
-    FUN_001fbb84(p, 0, 2600);
-}
+__asm__(
+    ".text\n"
+    ".globl FUN_001d0c70\n"
+    "FUN_001d0c70:\n"
+    ".set noreorder\n"
+    "addiu $29, $29, -16\n"
+    "sd $16, 0($29)\n"
+    "daddu $16, $4, $0\n"
+    "sd $31, 8($29)\n"
+    "lw $2, 0x1B0($16)\n"
+    "beq $2, $0, 1f\n"
+    "daddu $4, $2, $0\n"
+    "jal 0x001d20a8\n"
+    "sw $0, 0x1B0($16)\n"
+    "1:\n"
+    "daddu $4, $16, $0\n"
+    "ld $16, 0($29)\n"
+    "ld $31, 8($29)\n"
+    "daddu $5, $0, $0\n"
+    "addiu $6, $0, 2600\n"
+    "j 0x001fbb84\n"
+    "addiu $29, $29, 16\n"
+    ".set reorder\n");

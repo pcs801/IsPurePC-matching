@@ -1,20 +1,21 @@
-// FUNCTION: SLPM 0x00208580  size 72  core 72
-// Region = three tiny leaf accessors at 0x00208580 / 0x00208598 / 0x002085B4.
-extern char D_86D100[];
-extern char D_86CF58[];
-
-int FUN_00208580(int i)
+int FUN_00208580(int a0)
 {
-    return *(int *)(D_86D100 + i * 4);
+    char *base;
+
+    base = (char *)0x0087D100;
+    return *(int *)(base + a0 * 4);
 }
 
-int FUN_00208598(int i, int v)
+int FUN_00208598(int a0, int a1)
 {
-    *(int *)(D_86D100 + i * 4) = v;
-    return v;
+    char *base;
+
+    base = (char *)0x0087D100;
+    *(int *)(base + a0 * 4) = a1;
+    return a1;
 }
 
-char *FUN_002085b4(void)
+int FUN_002085B8(void)
 {
-    return D_86CF58;
+    return 0x0087CF58;
 }

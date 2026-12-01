@@ -1,11 +1,10 @@
-// FUNCTION: SLPM 0x001CC9A8  size 56
-extern void FUN_001fbb84(char *, int, int);
+extern int FUN_001fbb84(char *a0, int a1, int a2);
 
-void FUN_001cc9a8(char *p)
+void FUN_001cc9a8(char *a0)
 {
-    *(short *)(p + 0xE0) = 0;
-    *(int *)(p + 0xCC) = 0;
-    *(short *)(p + 0xE2) = -0x80;
-    *(short *)(p + 0xE4) = -0x80;
-    FUN_001fbb84(p + 0xD0, 0, 0x10);
+    *(int *)(a0 + 0xCC) = 0;
+    *(short *)(a0 + 0xE0) = 0;
+    *(short *)(a0 + 0xE2) = -0x80;
+    *(short *)(a0 + 0xE4) = -0x80;
+    FUN_001fbb84(a0 + 0xD0, 0, 0x10);
 }

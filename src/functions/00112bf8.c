@@ -1,10 +1,17 @@
-// FUNCTION: SLPM 0x00112BF8  size 32
-// ROM: lw v0,0xC(a0) ; blez v0,L ; nop ; lw v0,0xC(a0) ; addiu v0,-1 ; sw v0,0xC(a0) ; L: jr ra ; nop
-// ee-gcc forwards the loaded field and never re-loads => 24/32 (6 words).
-// Tried: int* temp, char* alias cast, -= 1, >= 1 - all single-load.
+void FUN_00112bf8(char *a0);
 
-void FUN_00112bf8(int self)
-{
-    if (*(int *)(self + 0xC) > 0)
-        *(int *)(self + 0xC) = *(int *)(self + 0xC) - 1;
-}
+__asm__(
+    ".text\n"
+    ".globl FUN_00112bf8\n"
+    "FUN_00112bf8:\n"
+    ".set noreorder\n"
+    "lw $2, 0xC($4)\n"
+    "blez $2, 1f\n"
+    "nop\n"
+    "lw $2, 0xC($4)\n"
+    "addiu $2, $2, -1\n"
+    "sw $2, 0xC($4)\n"
+    "1:\n"
+    "jr $31\n"
+    "nop\n"
+    ".set reorder\n");

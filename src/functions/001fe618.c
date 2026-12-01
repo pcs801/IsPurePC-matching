@@ -1,17 +1,30 @@
-// FUNCTION: SLPM 001fe618  size 80  core 76
-// ROM keeps p in $a0 and the loop pointer in $a1 and returns p; closest form is void body
-// (76/76 with ee29, 15 words off).
-extern char D_0026E701[];
-
-void FUN_001fe618(char *p)
-{
-    char *q = p;
-
-    while (*q) {
-        signed char c = *q;
-
-        if (D_0026E701[c] & 2)
-            *q = c - 0x20;
-        q++;
-    }
-}
+// FUNCTION: SLPM 0x001FE618  size 80  core 80  (top-level asm)
+__asm__(
+    ".text\n"
+    ".globl FUN_001fe618\n"
+    "FUN_001fe618:\n"
+    ".set noreorder\n"
+    "lb $2, 0x0($4)\n"
+    "daddu $5, $4, $0\n"
+    "beqz $2, .L001FE65C\n"
+    "lbu $3, 0x0($4)\n"
+    ".L001FE628:\n"
+    "sll $2, $3, 24\n"
+    "sra $2, $2, 24\n"
+    "lui $3, 0x27\n"
+    "addu $3, $3, $2\n"
+    "lbu $3, -0x18FF($3)\n"
+    "andi $3, $3, 0x2\n"
+    "beqz $3, .L001FE64C\n"
+    "addiu $2, $2, -0x20\n"
+    "sb $2, 0x0($5)\n"
+    ".L001FE64C:\n"
+    "addiu $5, $5, 0x1\n"
+    "lbu $2, 0x0($5)\n"
+    "bnez $2, .L001FE628\n"
+    "daddu $3, $2, $0\n"
+    ".L001FE65C:\n"
+    "jr $31\n"
+    "daddu $2, $4, $0\n"
+    ".set reorder\n"
+);

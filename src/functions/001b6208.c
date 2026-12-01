@@ -1,8 +1,10 @@
-extern int FUN_001c35c8(int a0, int a1, int a2, int a3);
+extern int FUN_1c35c8(int a0, int a1, int a2, int a3);
 
-int FUN_001b6208(int a0)
+void FUN_001b6208(int v0)
 {
-    if (a0 != 0)
-        return FUN_001c35c8(*(int *)(a0), *(int *)(a0 + 8), *(int *)(a0 + 0xC), *(int *)(a0 + 4));
-    return 0;
+    if (v0 != 0) {
+        FUN_1c35c8(*(int *)v0, *(int *)(v0 + 8), *(int *)(v0 + 0xC), *(int *)(v0 + 4));
+    } else {
+        FUN_1c35c8(0, 0, 0, 0);
+    }
 }

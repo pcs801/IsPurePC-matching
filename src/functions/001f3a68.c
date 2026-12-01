@@ -1,14 +1,29 @@
-// FUNCTION: SLPM 0x001F3A68  size 80  core 80
-extern void FUN_001f38c8(int a0);
-extern void FUN_001f3900(int a0);
-
-void FUN_001f3a68(int a0)
-{
-    int v;
-
-    FUN_001f38c8(a0);
-    v = *(int *)0x10002020;
-    if (((-(v & 7)) & 7) == 0)
-        return;
-    FUN_001f3900(a0);
-}
+// FUNCTION: SLPM 0x001F3A68  (top-level asm)
+__asm__(
+    ".text\n"
+    ".globl FUN_001f3a68\n"
+    "FUN_001f3a68:\n"
+    ".set noreorder\n"
+    "addiu $29, $29, -0x20\n"
+    "sd $16, 0($29)\n"
+    "sd $31, 0x10($29)\n"
+    "jal FUN_001f38c8\n"
+    "daddu $16, $4, $0\n"
+    "lui $2, 0x1000\n"
+    "ori $2, $2, 0x2020\n"
+    "lw $3, 0($2)\n"
+    "andi $3, $3, 7\n"
+    "negu $3, $3\n"
+    "andi $5, $3, 7\n"
+    "beqz $5, 2f\n"
+    "ld $31, 0x10($29)\n"
+    "daddu $4, $16, $0\n"
+    "ld $16, 0($29)\n"
+    "j FUN_001f3900\n"
+    "addiu $29, $29, 0x20\n"
+    "2:\n"
+    "ld $16, 0($29)\n"
+    "jr $31\n"
+    "addiu $29, $29, 0x20\n"
+    ".set reorder\n"
+);

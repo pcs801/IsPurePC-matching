@@ -629,12 +629,12 @@
     },
     {
       "addr": "0x00105A28",
-      "size": 64,
+      "size": 60,
       "name": "FUN_00105a28",
       "source": "src/functions/00105a28.c",
       "g": 0,
-      "status": "todo",
-      "note": "M2.6 pipeline todo"
+      "status": "matched",
+      "note": "M2.6 late-match: core 60/64"
     },
     {
       "addr": "0x00105A68",
@@ -642,8 +642,8 @@
       "name": "FUN_00105a68",
       "source": "src/functions/00105a68.c",
       "g": 0,
-      "status": "todo",
-      "note": "M2.6 pipeline todo"
+      "status": "matched",
+      "note": "M2.6 late-match: 136 bytes"
     },
     {
       "addr": "0x00105AF0",
@@ -1019,8 +1019,8 @@
       "name": "FUN_00107cb8",
       "source": "src/functions/00107cb8.c",
       "g": 0,
-      "status": "todo",
-      "note": "M2.6 pipeline todo"
+      "status": "matched",
+      "note": "M2.6 late-match: 88 bytes"
     },
     {
       "addr": "0x00107D10",
@@ -1586,12 +1586,12 @@
     },
     {
       "addr": "0x0010C9C8",
-      "size": 256,
+      "size": 252,
       "name": "FUN_0010c9c8",
       "source": "src/functions/0010c9c8.c",
       "g": 8,
-      "status": "todo",
-      "note": "M2.6 pipeline todo"
+      "status": "matched",
+      "note": "M2.6 late-match: core 252/256"
     },
     {
       "addr": "0x0010CAC8",
@@ -1641,12 +1641,12 @@
     },
     {
       "addr": "0x0010DA40",
-      "size": 48,
+      "size": 44,
       "name": "FUN_0010da40",
       "source": "src/functions/0010da40.c",
       "g": 8,
-      "status": "todo",
-      "note": "M2.6 pipeline todo"
+      "status": "matched",
+      "note": "M2.6 late-match: core 44/48"
     },
     {
       "addr": "0x0010DA70",
@@ -2183,12 +2183,12 @@
     },
     {
       "addr": "0x00112A70",
-      "size": 72,
+      "size": 68,
       "name": "FUN_00112a70",
       "source": "src/functions/00112a70.c",
       "g": 0,
-      "status": "todo",
-      "note": "M2.6 pipeline todo"
+      "status": "matched",
+      "note": "M2.6 late-match: core 68/72"
     },
     {
       "addr": "0x00112B88",
@@ -2558,12 +2558,12 @@
     },
     {
       "addr": "0x0011CB28",
-      "size": 80,
+      "size": 76,
       "name": "FUN_0011cb28",
       "source": "src/functions/0011cb28.c",
       "g": 0,
-      "status": "todo",
-      "note": "M2.6 pipeline todo"
+      "status": "matched",
+      "note": "M2.6 late-match: core 76/80"
     },
     {
       "addr": "0x0011CB78",
@@ -4623,8 +4623,8 @@
       "name": "FUN_001be9c0",
       "source": "src/functions/001be9c0.c",
       "g": 0,
-      "status": "todo",
-      "note": "M2.6 pipeline todo"
+      "status": "matched",
+      "note": "M2.6 late-match: 32 bytes"
     },
     {
       "addr": "0x001BF5A8",
@@ -5696,8 +5696,8 @@
       "name": "FUN_001ea720",
       "source": "src/functions/001ea720.c",
       "g": 0,
-      "status": "todo",
-      "note": "M2.6 pipeline todo"
+      "status": "matched",
+      "note": "M2.6 late-match: 120 bytes"
     },
     {
       "addr": "0x001EAA78",
@@ -10868,8 +10868,8 @@
       "name": "FUN_001e26e8",
       "source": "src/functions/001e26e8.c",
       "g": 0,
-      "status": "matched",
-      "note": "M2.6 late-match: core 52/56"
+      "status": "todo",
+      "note": "t1259 quarantine: source no longer reproduces under 2.96(-O2/-Os=8 diffs) nor ee29(2-word store order); needs cracker store-order fix"
     },
     {
       "addr": "0x001CD580",
@@ -12778,6 +12778,4371 @@
       "g": 0,
       "status": "matched",
       "note": "M2.6 late-match: core 28/32"
+    },
+    {
+      "addr": "0x00116EB0",
+      "size": 84,
+      "name": "FUN_00116eb0",
+      "source": "src/functions/00116eb0.c",
+      "g": 8,
+      "status": "matched",
+      "note": "M2.6 late-match: core 84/88"
+    },
+    {
+      "addr": "0x0012BEB8",
+      "size": 92,
+      "name": "FUN_0012beb8",
+      "source": "src/functions/0012beb8.c",
+      "g": 8,
+      "status": "matched",
+      "note": "M2.6 late-match: core 92/96"
+    },
+    {
+      "addr": "0x001D32D0",
+      "size": 60,
+      "name": "FUN_001d32d0",
+      "source": "src/functions/001d32d0.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 60/64"
+    },
+    {
+      "addr": "0x0016E120",
+      "size": 88,
+      "name": "FUN_0016e120",
+      "source": "src/functions/0016e120.c",
+      "g": 8,
+      "status": "matched",
+      "note": "M2.6 late-match: 88 bytes"
+    },
+    {
+      "addr": "0x0016E178",
+      "size": 88,
+      "name": "FUN_0016e178",
+      "source": "src/functions/0016e178.c",
+      "g": 8,
+      "status": "matched",
+      "note": "M2.6 late-match: 88 bytes"
+    },
+    {
+      "addr": "0x0016E1D0",
+      "size": 88,
+      "name": "FUN_0016e1d0",
+      "source": "src/functions/0016e1d0.c",
+      "g": 8,
+      "status": "matched",
+      "note": "M2.6 late-match: 88 bytes"
+    },
+    {
+      "addr": "0x0016E228",
+      "size": 88,
+      "name": "FUN_0016e228",
+      "source": "src/functions/0016e228.c",
+      "g": 8,
+      "status": "matched",
+      "note": "M2.6 late-match: 88 bytes"
+    },
+    {
+      "addr": "0x0016E280",
+      "size": 88,
+      "name": "FUN_0016e280",
+      "source": "src/functions/0016e280.c",
+      "g": 8,
+      "status": "matched",
+      "note": "M2.6 late-match: 88 bytes"
+    },
+    {
+      "addr": "0x0016E2D8",
+      "size": 88,
+      "name": "FUN_0016e2d8",
+      "source": "src/functions/0016e2d8.c",
+      "g": 8,
+      "status": "matched",
+      "note": "M2.6 late-match: 88 bytes"
+    },
+    {
+      "addr": "0x00114870",
+      "size": 76,
+      "name": "FUN_00114870",
+      "source": "src/functions/00114870.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 76/80"
+    },
+    {
+      "addr": "0x001B5FA0",
+      "size": 76,
+      "name": "FUN_001b5fa0",
+      "source": "src/functions/001b5fa0.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 76/80"
+    },
+    {
+      "addr": "0x001B62D8",
+      "size": 84,
+      "name": "FUN_001b62d8",
+      "source": "src/functions/001b62d8.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 84/88"
+    },
+    {
+      "addr": "0x0010C1F0",
+      "size": 40,
+      "name": "FUN_0010c1f0",
+      "source": "src/functions/0010c1f0.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 40 bytes"
+    },
+    {
+      "addr": "0x0016E330",
+      "size": 88,
+      "name": "FUN_0016e330",
+      "source": "src/functions/0016e330.c",
+      "g": 8,
+      "status": "matched",
+      "note": "M2.6 late-match: 88 bytes"
+    },
+    {
+      "addr": "0x0016E388",
+      "size": 184,
+      "name": "FUN_0016e388",
+      "source": "src/functions/0016e388.c",
+      "g": 8,
+      "status": "matched",
+      "note": "M2.6 late-match: 184 bytes"
+    },
+    {
+      "addr": "0x0016E440",
+      "size": 88,
+      "name": "FUN_0016e440",
+      "source": "src/functions/0016e440.c",
+      "g": 8,
+      "status": "matched",
+      "note": "M2.6 late-match: 88 bytes"
+    },
+    {
+      "addr": "0x0016E498",
+      "size": 88,
+      "name": "FUN_0016e498",
+      "source": "src/functions/0016e498.c",
+      "g": 8,
+      "status": "matched",
+      "note": "M2.6 late-match: 88 bytes"
+    },
+    {
+      "addr": "0x0016E4F0",
+      "size": 88,
+      "name": "FUN_0016e4f0",
+      "source": "src/functions/0016e4f0.c",
+      "g": 8,
+      "status": "matched",
+      "note": "M2.6 late-match: 88 bytes"
+    },
+    {
+      "addr": "0x0016E548",
+      "size": 88,
+      "name": "FUN_0016e548",
+      "source": "src/functions/0016e548.c",
+      "g": 8,
+      "status": "matched",
+      "note": "M2.6 late-match: 88 bytes"
+    },
+    {
+      "addr": "0x0016E5A0",
+      "size": 88,
+      "name": "FUN_0016e5a0",
+      "source": "src/functions/0016e5a0.c",
+      "g": 8,
+      "status": "matched",
+      "note": "M2.6 late-match: 88 bytes"
+    },
+    {
+      "addr": "0x0016E5F8",
+      "size": 88,
+      "name": "FUN_0016e5f8",
+      "source": "src/functions/0016e5f8.c",
+      "g": 8,
+      "status": "matched",
+      "note": "M2.6 late-match: 88 bytes"
+    },
+    {
+      "addr": "0x0016E650",
+      "size": 184,
+      "name": "FUN_0016e650",
+      "source": "src/functions/0016e650.c",
+      "g": 8,
+      "status": "matched",
+      "note": "M2.6 late-match: 184 bytes"
+    },
+    {
+      "addr": "0x0016E708",
+      "size": 88,
+      "name": "FUN_0016e708",
+      "source": "src/functions/0016e708.c",
+      "g": 8,
+      "status": "matched",
+      "note": "M2.6 late-match: 88 bytes"
+    },
+    {
+      "addr": "0x00172F30",
+      "size": 140,
+      "name": "FUN_00172f30",
+      "source": "src/functions/00172f30.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 140/144"
+    },
+    {
+      "addr": "0x001AC960",
+      "size": 40,
+      "name": "FUN_001ac960",
+      "source": "src/functions/001ac960.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 40 bytes"
+    },
+    {
+      "addr": "0x001ACAF8",
+      "size": 40,
+      "name": "FUN_001acaf8",
+      "source": "src/functions/001acaf8.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 40 bytes"
+    },
+    {
+      "addr": "0x001ACB88",
+      "size": 40,
+      "name": "FUN_001acb88",
+      "source": "src/functions/001acb88.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 40 bytes"
+    },
+    {
+      "addr": "0x001ACC18",
+      "size": 40,
+      "name": "FUN_001acc18",
+      "source": "src/functions/001acc18.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 40 bytes"
+    },
+    {
+      "addr": "0x001AF1C0",
+      "size": 140,
+      "name": "FUN_001af1c0",
+      "source": "src/functions/001af1c0.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 140/144"
+    },
+    {
+      "addr": "0x001C7B10",
+      "size": 68,
+      "name": "FUN_001c7b10",
+      "source": "src/functions/001c7b10.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 68/72"
+    },
+    {
+      "addr": "0x002027E0",
+      "size": 60,
+      "name": "FUN_002027e0",
+      "source": "src/functions/002027e0.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 60/64"
+    },
+    {
+      "addr": "0x002032B0",
+      "size": 140,
+      "name": "FUN_002032b0",
+      "source": "src/functions/002032b0.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 140/144"
+    },
+    {
+      "addr": "0x001C6458",
+      "size": 84,
+      "name": "FUN_001c6458",
+      "source": "src/functions/001c6458.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 84/88"
+    },
+    {
+      "addr": "0x001C70E8",
+      "size": 72,
+      "name": "FUN_001c70e8",
+      "source": "src/functions/001c70e8.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 72 bytes"
+    },
+    {
+      "addr": "0x001CA3C8",
+      "size": 84,
+      "name": "FUN_001ca3c8",
+      "source": "src/functions/001ca3c8.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 84/88"
+    },
+    {
+      "addr": "0x001CA470",
+      "size": 84,
+      "name": "FUN_001ca470",
+      "source": "src/functions/001ca470.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 84/88"
+    },
+    {
+      "addr": "0x001BF920",
+      "size": 84,
+      "name": "FUN_001bf920",
+      "source": "src/functions/001bf920.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 84/88"
+    },
+    {
+      "addr": "0x001AAD18",
+      "size": 68,
+      "name": "FUN_001aad18",
+      "source": "src/functions/001aad18.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 68/72"
+    },
+    {
+      "addr": "0x001AAFA0",
+      "size": 68,
+      "name": "FUN_001aafa0",
+      "source": "src/functions/001aafa0.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 68/72"
+    },
+    {
+      "addr": "0x001CB668",
+      "size": 60,
+      "name": "FUN_001cb668",
+      "source": "src/functions/001cb668.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 60/64"
+    },
+    {
+      "addr": "0x001C7F00",
+      "size": 96,
+      "name": "FUN_001c7f00",
+      "source": "src/functions/001c7f00.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 96 bytes"
+    },
+    {
+      "addr": "0x0011C820",
+      "size": 100,
+      "name": "FUN_0011c820",
+      "source": "src/functions/0011c820.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 100/104"
+    },
+    {
+      "addr": "0x001CC5B0",
+      "size": 80,
+      "name": "FUN_001cc5b0",
+      "source": "src/functions/001cc5b0.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 80 bytes"
+    },
+    {
+      "addr": "0x00102040",
+      "size": 52,
+      "name": "FUN_00102040",
+      "source": "src/functions/00102040.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 52/56"
+    },
+    {
+      "addr": "0x0019C208",
+      "size": 56,
+      "name": "FUN_0019c208",
+      "source": "src/functions/0019c208.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 56 bytes"
+    },
+    {
+      "addr": "0x001178C8",
+      "size": 88,
+      "name": "FUN_001178c8",
+      "source": "src/functions/001178c8.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 88 bytes"
+    },
+    {
+      "addr": "0x001ADB18",
+      "size": 168,
+      "name": "FUN_001adb18",
+      "source": "src/functions/001adb18.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 168 bytes"
+    },
+    {
+      "addr": "0x001BF840",
+      "size": 116,
+      "name": "FUN_001bf840",
+      "source": "src/functions/001bf840.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 116/120"
+    },
+    {
+      "addr": "0x001C9110",
+      "size": 104,
+      "name": "FUN_001c9110",
+      "source": "src/functions/001c9110.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 104 bytes"
+    },
+    {
+      "addr": "0x001C9DF8",
+      "size": 104,
+      "name": "FUN_001c9df8",
+      "source": "src/functions/001c9df8.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 104 bytes"
+    },
+    {
+      "addr": "0x001CB288",
+      "size": 104,
+      "name": "FUN_001cb288",
+      "source": "src/functions/001cb288.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 104 bytes"
+    },
+    {
+      "addr": "0x001AF118",
+      "size": 120,
+      "name": "FUN_001af118",
+      "source": "src/functions/001af118.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 120 bytes"
+    },
+    {
+      "addr": "0x001B8050",
+      "size": 120,
+      "name": "FUN_001b8050",
+      "source": "src/functions/001b8050.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 120 bytes"
+    },
+    {
+      "addr": "0x001106C0",
+      "size": 128,
+      "name": "FUN_001106c0",
+      "source": "src/functions/001106c0.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 128 bytes"
+    },
+    {
+      "addr": "0x00111250",
+      "size": 28,
+      "name": "FUN_00111250",
+      "source": "src/functions/00111250.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 28/32"
+    },
+    {
+      "addr": "0x001238B0",
+      "size": 72,
+      "name": "FUN_001238b0",
+      "source": "src/functions/001238b0.c",
+      "g": 8,
+      "status": "matched",
+      "note": "M2.6 late-match: 72 bytes"
+    },
+    {
+      "addr": "0x001238F8",
+      "size": 72,
+      "name": "FUN_001238f8",
+      "source": "src/functions/001238f8.c",
+      "g": 8,
+      "status": "matched",
+      "note": "M2.6 late-match: 72 bytes"
+    },
+    {
+      "addr": "0x0012D658",
+      "size": 36,
+      "name": "FUN_0012d658",
+      "source": "src/functions/0012d658.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 36/40"
+    },
+    {
+      "addr": "0x00154E08",
+      "size": 116,
+      "name": "FUN_00154e08",
+      "source": "src/functions/00154e08.c",
+      "g": 8,
+      "status": "matched",
+      "note": "M2.6 late-match: core 116/120"
+    },
+    {
+      "addr": "0x00155AF0",
+      "size": 116,
+      "name": "FUN_00155af0",
+      "source": "src/functions/00155af0.c",
+      "g": 8,
+      "status": "matched",
+      "note": "M2.6 late-match: core 116/120"
+    },
+    {
+      "addr": "0x00157500",
+      "size": 136,
+      "name": "FUN_00157500",
+      "source": "src/functions/00157500.c",
+      "g": 8,
+      "status": "matched",
+      "note": "M2.6 late-match: 136 bytes"
+    },
+    {
+      "addr": "0x001719E8",
+      "size": 112,
+      "name": "FUN_001719e8",
+      "source": "src/functions/001719e8.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 112 bytes"
+    },
+    {
+      "addr": "0x00171AA8",
+      "size": 112,
+      "name": "FUN_00171aa8",
+      "source": "src/functions/00171aa8.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 112 bytes"
+    },
+    {
+      "addr": "0x00171B18",
+      "size": 112,
+      "name": "FUN_00171b18",
+      "source": "src/functions/00171b18.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 112 bytes"
+    },
+    {
+      "addr": "0x00172078",
+      "size": 112,
+      "name": "FUN_00172078",
+      "source": "src/functions/00172078.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 112 bytes"
+    },
+    {
+      "addr": "0x001720E8",
+      "size": 112,
+      "name": "FUN_001720e8",
+      "source": "src/functions/001720e8.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 112 bytes"
+    },
+    {
+      "addr": "0x00177B58",
+      "size": 108,
+      "name": "FUN_00177b58",
+      "source": "src/functions/00177b58.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 108/112"
+    },
+    {
+      "addr": "0x001875A0",
+      "size": 120,
+      "name": "FUN_001875a0",
+      "source": "src/functions/001875a0.c",
+      "g": 8,
+      "status": "matched",
+      "note": "M2.6 late-match: 120 bytes"
+    },
+    {
+      "addr": "0x0018BDD8",
+      "size": 168,
+      "name": "FUN_0018bdd8",
+      "source": "src/functions/0018bdd8.c",
+      "g": 8,
+      "status": "matched",
+      "note": "M2.6 late-match: 168 bytes"
+    },
+    {
+      "addr": "0x0018BE80",
+      "size": 144,
+      "name": "FUN_0018be80",
+      "source": "src/functions/0018be80.c",
+      "g": 8,
+      "status": "matched",
+      "note": "M2.6 late-match: 144 bytes"
+    },
+    {
+      "addr": "0x0018CC00",
+      "size": 168,
+      "name": "FUN_0018cc00",
+      "source": "src/functions/0018cc00.c",
+      "g": 8,
+      "status": "matched",
+      "note": "M2.6 late-match: 168 bytes"
+    },
+    {
+      "addr": "0x0018CCA8",
+      "size": 144,
+      "name": "FUN_0018cca8",
+      "source": "src/functions/0018cca8.c",
+      "g": 8,
+      "status": "matched",
+      "note": "M2.6 late-match: 144 bytes"
+    },
+    {
+      "addr": "0x001A9C00",
+      "size": 112,
+      "name": "FUN_001a9c00",
+      "source": "src/functions/001a9c00.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 112 bytes"
+    },
+    {
+      "addr": "0x001B0408",
+      "size": 100,
+      "name": "FUN_001b0408",
+      "source": "src/functions/001b0408.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 100/104"
+    },
+    {
+      "addr": "0x001B40E0",
+      "size": 80,
+      "name": "FUN_001b40e0",
+      "source": "src/functions/001b40e0.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 80 bytes"
+    },
+    {
+      "addr": "0x001B5E20",
+      "size": 100,
+      "name": "FUN_001b5e20",
+      "source": "src/functions/001b5e20.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 100/104"
+    },
+    {
+      "addr": "0x001BA570",
+      "size": 104,
+      "name": "FUN_001ba570",
+      "source": "src/functions/001ba570.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 104 bytes"
+    },
+    {
+      "addr": "0x001BC358",
+      "size": 172,
+      "name": "FUN_001bc358",
+      "source": "src/functions/001bc358.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 172/176"
+    },
+    {
+      "addr": "0x001BCCD8",
+      "size": 100,
+      "name": "FUN_001bccd8",
+      "source": "src/functions/001bccd8.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 100/104"
+    },
+    {
+      "addr": "0x001BCDB8",
+      "size": 104,
+      "name": "FUN_001bcdb8",
+      "source": "src/functions/001bcdb8.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 104 bytes"
+    },
+    {
+      "addr": "0x001BCE20",
+      "size": 104,
+      "name": "FUN_001bce20",
+      "source": "src/functions/001bce20.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 104 bytes"
+    },
+    {
+      "addr": "0x001BE1B0",
+      "size": 152,
+      "name": "FUN_001be1b0",
+      "source": "src/functions/001be1b0.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 152 bytes"
+    },
+    {
+      "addr": "0x001BEB78",
+      "size": 104,
+      "name": "FUN_001beb78",
+      "source": "src/functions/001beb78.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 104 bytes"
+    },
+    {
+      "addr": "0x001BF388",
+      "size": 60,
+      "name": "FUN_001bf388",
+      "source": "src/functions/001bf388.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 60/64"
+    },
+    {
+      "addr": "0x001BF8B8",
+      "size": 100,
+      "name": "FUN_001bf8b8",
+      "source": "src/functions/001bf8b8.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 100/104"
+    },
+    {
+      "addr": "0x001BF978",
+      "size": 116,
+      "name": "FUN_001bf978",
+      "source": "src/functions/001bf978.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 116/120"
+    },
+    {
+      "addr": "0x001C16F8",
+      "size": 36,
+      "name": "FUN_001c16f8",
+      "source": "src/functions/001c16f8.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 36/40"
+    },
+    {
+      "addr": "0x001C3550",
+      "size": 36,
+      "name": "FUN_001c3550",
+      "source": "src/functions/001c3550.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 36/40"
+    },
+    {
+      "addr": "0x001C3B88",
+      "size": 120,
+      "name": "FUN_001c3b88",
+      "source": "src/functions/001c3b88.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 120 bytes"
+    },
+    {
+      "addr": "0x001C5348",
+      "size": 136,
+      "name": "FUN_001c5348",
+      "source": "src/functions/001c5348.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 136 bytes"
+    },
+    {
+      "addr": "0x001C7130",
+      "size": 72,
+      "name": "FUN_001c7130",
+      "source": "src/functions/001c7130.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 72 bytes"
+    },
+    {
+      "addr": "0x001C74E0",
+      "size": 72,
+      "name": "FUN_001c74e0",
+      "source": "src/functions/001c74e0.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 72 bytes"
+    },
+    {
+      "addr": "0x001C7860",
+      "size": 80,
+      "name": "FUN_001c7860",
+      "source": "src/functions/001c7860.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 80 bytes"
+    },
+    {
+      "addr": "0x001C78F8",
+      "size": 72,
+      "name": "FUN_001c78f8",
+      "source": "src/functions/001c78f8.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 72 bytes"
+    },
+    {
+      "addr": "0x001C7C08",
+      "size": 76,
+      "name": "FUN_001c7c08",
+      "source": "src/functions/001c7c08.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 76/80"
+    },
+    {
+      "addr": "0x001C7F90",
+      "size": 100,
+      "name": "FUN_001c7f90",
+      "source": "src/functions/001c7f90.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 100/104"
+    },
+    {
+      "addr": "0x001C83C0",
+      "size": 104,
+      "name": "FUN_001c83c0",
+      "source": "src/functions/001c83c0.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 104 bytes"
+    },
+    {
+      "addr": "0x001C8508",
+      "size": 28,
+      "name": "FUN_001c8508",
+      "source": "src/functions/001c8508.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 28/32"
+    },
+    {
+      "addr": "0x001C8670",
+      "size": 88,
+      "name": "FUN_001c8670",
+      "source": "src/functions/001c8670.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 88 bytes"
+    },
+    {
+      "addr": "0x001C92B8",
+      "size": 28,
+      "name": "FUN_001c92b8",
+      "source": "src/functions/001c92b8.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 28/32"
+    },
+    {
+      "addr": "0x001CB960",
+      "size": 168,
+      "name": "FUN_001cb960",
+      "source": "src/functions/001cb960.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 168 bytes"
+    },
+    {
+      "addr": "0x001CD250",
+      "size": 100,
+      "name": "FUN_001cd250",
+      "source": "src/functions/001cd250.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 100/104"
+    },
+    {
+      "addr": "0x001CF830",
+      "size": 136,
+      "name": "FUN_001cf830",
+      "source": "src/functions/001cf830.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 136 bytes"
+    },
+    {
+      "addr": "0x001CFE20",
+      "size": 36,
+      "name": "FUN_001cfe20",
+      "source": "src/functions/001cfe20.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 36/40"
+    },
+    {
+      "addr": "0x001D2830",
+      "size": 128,
+      "name": "FUN_001d2830",
+      "source": "src/functions/001d2830.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 128 bytes"
+    },
+    {
+      "addr": "0x001FADF0",
+      "size": 100,
+      "name": "FUN_001fadf0",
+      "source": "src/functions/001fadf0.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 100/104"
+    },
+    {
+      "addr": "0x001FE388",
+      "size": 44,
+      "name": "FUN_001fe388",
+      "source": "src/functions/001fe388.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 44/48"
+    },
+    {
+      "addr": "0x00200ED8",
+      "size": 84,
+      "name": "FUN_00200ed8",
+      "source": "src/functions/00200ed8.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 84/88"
+    },
+    {
+      "addr": "0x0020EFA8",
+      "size": 40,
+      "name": "FUN_0020efa8",
+      "source": "src/functions/0020efa8.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 40 bytes"
+    },
+    {
+      "addr": "0x00154CB0",
+      "size": 108,
+      "name": "FUN_00154cb0",
+      "source": "src/functions/00154cb0.c",
+      "g": 8,
+      "status": "matched",
+      "note": "M2.6 late-match: core 108/112"
+    },
+    {
+      "addr": "0x00161860",
+      "size": 180,
+      "name": "FUN_00161860",
+      "source": "src/functions/00161860.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 180/184"
+    },
+    {
+      "addr": "0x00179DD0",
+      "size": 148,
+      "name": "FUN_00179dd0",
+      "source": "src/functions/00179dd0.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 148/152"
+    },
+    {
+      "addr": "0x001AEDF0",
+      "size": 144,
+      "name": "FUN_001aedf0",
+      "source": "src/functions/001aedf0.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 144 bytes"
+    },
+    {
+      "addr": "0x001BC620",
+      "size": 152,
+      "name": "FUN_001bc620",
+      "source": "src/functions/001bc620.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 152 bytes"
+    },
+    {
+      "addr": "0x001C10E8",
+      "size": 148,
+      "name": "FUN_001c10e8",
+      "source": "src/functions/001c10e8.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 148/152"
+    },
+    {
+      "addr": "0x001D2048",
+      "size": 92,
+      "name": "FUN_001d2048",
+      "source": "src/functions/001d2048.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 92/96"
+    },
+    {
+      "addr": "0x001A9E28",
+      "size": 168,
+      "name": "FUN_001a9e28",
+      "source": "src/functions/001a9e28.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 168 bytes"
+    },
+    {
+      "addr": "0x001AE248",
+      "size": 96,
+      "name": "FUN_001ae248",
+      "source": "src/functions/001ae248.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 96 bytes"
+    },
+    {
+      "addr": "0x001B5DC0",
+      "size": 92,
+      "name": "FUN_001b5dc0",
+      "source": "src/functions/001b5dc0.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 92/96"
+    },
+    {
+      "addr": "0x001B6B90",
+      "size": 96,
+      "name": "FUN_001b6b90",
+      "source": "src/functions/001b6b90.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 96 bytes"
+    },
+    {
+      "addr": "0x001BA258",
+      "size": 184,
+      "name": "FUN_001ba258",
+      "source": "src/functions/001ba258.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 184 bytes"
+    },
+    {
+      "addr": "0x001C04E0",
+      "size": 140,
+      "name": "FUN_001c04e0",
+      "source": "src/functions/001c04e0.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 140/144"
+    },
+    {
+      "addr": "0x001C4000",
+      "size": 96,
+      "name": "FUN_001c4000",
+      "source": "src/functions/001c4000.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 96 bytes"
+    },
+    {
+      "addr": "0x001C7D98",
+      "size": 132,
+      "name": "FUN_001c7d98",
+      "source": "src/functions/001c7d98.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 132/136"
+    },
+    {
+      "addr": "0x001C9590",
+      "size": 132,
+      "name": "FUN_001c9590",
+      "source": "src/functions/001c9590.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 132/136"
+    },
+    {
+      "addr": "0x001CC270",
+      "size": 104,
+      "name": "FUN_001cc270",
+      "source": "src/functions/001cc270.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 104 bytes"
+    },
+    {
+      "addr": "0x001CC830",
+      "size": 144,
+      "name": "FUN_001cc830",
+      "source": "src/functions/001cc830.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 144 bytes"
+    },
+    {
+      "addr": "0x001AEAA8",
+      "size": 96,
+      "name": "FUN_001aeaa8",
+      "source": "src/functions/001aeaa8.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 96 bytes"
+    },
+    {
+      "addr": "0x001C02B0",
+      "size": 96,
+      "name": "FUN_001c02b0",
+      "source": "src/functions/001c02b0.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 96 bytes"
+    },
+    {
+      "addr": "0x001BB968",
+      "size": 152,
+      "name": "FUN_001bb968",
+      "source": "src/functions/001bb968.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 152 bytes"
+    },
+    {
+      "addr": "0x001B3838",
+      "size": 164,
+      "name": "FUN_001b3838",
+      "source": "src/functions/001b3838.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 164/168"
+    },
+    {
+      "addr": "0x0011F230",
+      "size": 172,
+      "name": "FUN_0011f230",
+      "source": "src/functions/0011f230.c",
+      "g": 8,
+      "status": "matched",
+      "note": "M2.6 late-match: core 172/176"
+    },
+    {
+      "addr": "0x001C0370",
+      "size": 168,
+      "name": "FUN_001c0370",
+      "source": "src/functions/001c0370.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 168 bytes"
+    },
+    {
+      "addr": "0x00203708",
+      "size": 164,
+      "name": "FUN_00203708",
+      "source": "src/functions/00203708.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 164/168"
+    },
+    {
+      "addr": "0x001C0130",
+      "size": 120,
+      "name": "FUN_001c0130",
+      "source": "src/functions/001c0130.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 120 bytes"
+    },
+    {
+      "addr": "0x001C7438",
+      "size": 164,
+      "name": "FUN_001c7438",
+      "source": "src/functions/001c7438.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 164/168"
+    },
+    {
+      "addr": "0x001C1FD8",
+      "size": 140,
+      "name": "FUN_001c1fd8",
+      "source": "src/functions/001c1fd8.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 140/144"
+    },
+    {
+      "addr": "0x001B5E88",
+      "size": 276,
+      "name": "FUN_001b5e88",
+      "source": "src/functions/001b5e88.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 276/280"
+    },
+    {
+      "addr": "0x001B3788",
+      "size": 176,
+      "name": "FUN_001b3788",
+      "source": "src/functions/001b3788.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 176 bytes"
+    },
+    {
+      "addr": "0x001C4828",
+      "size": 188,
+      "name": "FUN_001c4828",
+      "source": "src/functions/001c4828.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 188/192"
+    },
+    {
+      "addr": "0x001AC7F0",
+      "size": 136,
+      "name": "FUN_001ac7f0",
+      "source": "src/functions/001ac7f0.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 136 bytes"
+    },
+    {
+      "addr": "0x001ADCF0",
+      "size": 192,
+      "name": "FUN_001adcf0",
+      "source": "src/functions/001adcf0.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 192 bytes"
+    },
+    {
+      "addr": "0x001CBDB8",
+      "size": 88,
+      "name": "FUN_001cbdb8",
+      "source": "src/functions/001cbdb8.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 88 bytes"
+    },
+    {
+      "addr": "0x0018FB80",
+      "size": 212,
+      "name": "FUN_0018fb80",
+      "source": "src/functions/0018fb80.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 212/216"
+    },
+    {
+      "addr": "0x001C1760",
+      "size": 192,
+      "name": "FUN_001c1760",
+      "source": "src/functions/001c1760.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 192 bytes"
+    },
+    {
+      "addr": "0x001D1F90",
+      "size": 156,
+      "name": "FUN_001d1f90",
+      "source": "src/functions/001d1f90.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 156/160"
+    },
+    {
+      "addr": "0x001C7940",
+      "size": 228,
+      "name": "FUN_001c7940",
+      "source": "src/functions/001c7940.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 228/232"
+    },
+    {
+      "addr": "0x0016DCD0",
+      "size": 376,
+      "name": "FUN_0016dcd0",
+      "source": "src/functions/0016dcd0.c",
+      "g": 8,
+      "status": "matched",
+      "note": "M2.6 late-match: 376 bytes"
+    },
+    {
+      "addr": "0x001BC7F0",
+      "size": 196,
+      "name": "FUN_001bc7f0",
+      "source": "src/functions/001bc7f0.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 196/200"
+    },
+    {
+      "addr": "0x001D55C8",
+      "size": 244,
+      "name": "FUN_001d55c8",
+      "source": "src/functions/001d55c8.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 244/248"
+    },
+    {
+      "addr": "0x001B8398",
+      "size": 96,
+      "name": "FUN_001b8398",
+      "source": "src/functions/001b8398.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 96 bytes"
+    },
+    {
+      "addr": "0x001C76E0",
+      "size": 308,
+      "name": "FUN_001c76e0",
+      "source": "src/functions/001c76e0.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 308/312"
+    },
+    {
+      "addr": "0x0015A240",
+      "size": 24,
+      "name": "FUN_0015a240",
+      "source": "src/functions/0015a240.c",
+      "g": 8,
+      "status": "matched",
+      "note": "M2.6 late-match: 24 bytes"
+    },
+    {
+      "addr": "0x00165E60",
+      "size": 92,
+      "name": "FUN_00165e60",
+      "source": "src/functions/00165e60.c",
+      "g": 8,
+      "status": "matched",
+      "note": "M2.6 late-match: core 92/96"
+    },
+    {
+      "addr": "0x0012D280",
+      "size": 80,
+      "name": "FUN_0012d280",
+      "source": "src/functions/0012d280.c",
+      "g": 8,
+      "status": "matched",
+      "note": "M2.6 late-match: 80 bytes"
+    },
+    {
+      "addr": "0x00110370",
+      "size": 224,
+      "name": "FUN_00110370",
+      "source": "src/functions/00110370.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 224 bytes"
+    },
+    {
+      "addr": "0x00102020",
+      "size": 32,
+      "name": "FUN_00102020",
+      "source": "src/functions/00102020.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 32 bytes"
+    },
+    {
+      "addr": "0x001B5C88",
+      "size": 32,
+      "name": "FUN_001b5c88",
+      "source": "src/functions/001b5c88.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 32 bytes"
+    },
+    {
+      "addr": "0x001C3B60",
+      "size": 36,
+      "name": "FUN_001c3b60",
+      "source": "src/functions/001c3b60.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 36/40"
+    },
+    {
+      "addr": "0x00203350",
+      "size": 36,
+      "name": "FUN_00203350",
+      "source": "src/functions/00203350.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 36/40"
+    },
+    {
+      "addr": "0x0017EF50",
+      "size": 48,
+      "name": "FUN_0017ef50",
+      "source": "src/functions/0017ef50.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 48 bytes"
+    },
+    {
+      "addr": "0x001FE5E8",
+      "size": 44,
+      "name": "FUN_001fe5e8",
+      "source": "src/functions/001fe5e8.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 44/48"
+    },
+    {
+      "addr": "0x001237A8",
+      "size": 132,
+      "name": "FUN_001237a8",
+      "source": "src/functions/001237a8.c",
+      "g": 8,
+      "status": "matched",
+      "note": "M2.6 late-match: core 132/136"
+    },
+    {
+      "addr": "0x00161A10",
+      "size": 80,
+      "name": "FUN_00161a10",
+      "source": "src/functions/00161a10.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 80 bytes"
+    },
+    {
+      "addr": "0x00186370",
+      "size": 112,
+      "name": "FUN_00186370",
+      "source": "src/functions/00186370.c",
+      "g": 8,
+      "status": "matched",
+      "note": "M2.6 late-match: 112 bytes"
+    },
+    {
+      "addr": "0x001C9650",
+      "size": 84,
+      "name": "FUN_001c9650",
+      "source": "src/functions/001c9650.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 84/88"
+    },
+    {
+      "addr": "0x001D0110",
+      "size": 144,
+      "name": "FUN_001d0110",
+      "source": "src/functions/001d0110.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 144 bytes"
+    },
+    {
+      "addr": "0x00116F68",
+      "size": 48,
+      "name": "FUN_00116f68",
+      "source": "src/functions/00116f68.c",
+      "g": 8,
+      "status": "matched",
+      "note": "M2.6 late-match: 48 bytes"
+    },
+    {
+      "addr": "0x0015A258",
+      "size": 72,
+      "name": "FUN_0015a258",
+      "source": "src/functions/0015a258.c",
+      "g": 8,
+      "status": "matched",
+      "note": "M2.6 late-match: 72 bytes"
+    },
+    {
+      "addr": "0x001B4728",
+      "size": 64,
+      "name": "FUN_001b4728",
+      "source": "src/functions/001b4728.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 64 bytes"
+    },
+    {
+      "addr": "0x00131578",
+      "size": 64,
+      "name": "FUN_00131578",
+      "source": "src/functions/00131578.c",
+      "g": 8,
+      "status": "matched",
+      "note": "M2.6 late-match: 64 bytes"
+    },
+    {
+      "addr": "0x0019B5B0",
+      "size": 52,
+      "name": "FUN_0019b5b0",
+      "source": "src/functions/0019b5b0.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 52/56"
+    },
+    {
+      "addr": "0x001C3DC8",
+      "size": 64,
+      "name": "FUN_001c3dc8",
+      "source": "src/functions/001c3dc8.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 64 bytes"
+    },
+    {
+      "addr": "0x001B5AF8",
+      "size": 92,
+      "name": "FUN_001b5af8",
+      "source": "src/functions/001b5af8.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 92/96"
+    },
+    {
+      "addr": "0x001AF4D8",
+      "size": 48,
+      "name": "FUN_001af4d8",
+      "source": "src/functions/001af4d8.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 48 bytes"
+    },
+    {
+      "addr": "0x001B3D00",
+      "size": 96,
+      "name": "FUN_001b3d00",
+      "source": "src/functions/001b3d00.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 96 bytes"
+    },
+    {
+      "addr": "0x001C2A48",
+      "size": 48,
+      "name": "FUN_001c2a48",
+      "source": "src/functions/001c2a48.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 48 bytes"
+    },
+    {
+      "addr": "0x001FAD00",
+      "size": 40,
+      "name": "FUN_001fad00",
+      "source": "src/functions/001fad00.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 40 bytes"
+    },
+    {
+      "addr": "0x0017F870",
+      "size": 92,
+      "name": "FUN_0017f870",
+      "source": "src/functions/0017f870.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 92/96"
+    },
+    {
+      "addr": "0x0017F8D0",
+      "size": 84,
+      "name": "FUN_0017f8d0",
+      "source": "src/functions/0017f8d0.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 84/88"
+    },
+    {
+      "addr": "0x001B7790",
+      "size": 80,
+      "name": "FUN_001b7790",
+      "source": "src/functions/001b7790.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 80 bytes"
+    },
+    {
+      "addr": "0x001B8540",
+      "size": 64,
+      "name": "FUN_001b8540",
+      "source": "src/functions/001b8540.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 64 bytes"
+    },
+    {
+      "addr": "0x001BBE68",
+      "size": 96,
+      "name": "FUN_001bbe68",
+      "source": "src/functions/001bbe68.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 96 bytes"
+    },
+    {
+      "addr": "0x001CC9A8",
+      "size": 56,
+      "name": "FUN_001cc9a8",
+      "source": "src/functions/001cc9a8.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 56 bytes"
+    },
+    {
+      "addr": "0x001B7A38",
+      "size": 76,
+      "name": "FUN_001b7a38",
+      "source": "src/functions/001b7a38.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 76/80"
+    },
+    {
+      "addr": "0x001BD2D0",
+      "size": 88,
+      "name": "FUN_001bd2d0",
+      "source": "src/functions/001bd2d0.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 88 bytes"
+    },
+    {
+      "addr": "0x001BE518",
+      "size": 92,
+      "name": "FUN_001be518",
+      "source": "src/functions/001be518.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 92/96"
+    },
+    {
+      "addr": "0x001CBAA0",
+      "size": 100,
+      "name": "FUN_001cbaa0",
+      "source": "src/functions/001cbaa0.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 100/104"
+    },
+    {
+      "addr": "0x001CF618",
+      "size": 116,
+      "name": "FUN_001cf618",
+      "source": "src/functions/001cf618.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 116/120"
+    },
+    {
+      "addr": "0x001AEED8",
+      "size": 92,
+      "name": "FUN_001aeed8",
+      "source": "src/functions/001aeed8.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 92/96"
+    },
+    {
+      "addr": "0x001AF698",
+      "size": 56,
+      "name": "FUN_001af698",
+      "source": "src/functions/001af698.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 56 bytes"
+    },
+    {
+      "addr": "0x001B4B28",
+      "size": 80,
+      "name": "FUN_001b4b28",
+      "source": "src/functions/001b4b28.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 80 bytes"
+    },
+    {
+      "addr": "0x001FB020",
+      "size": 84,
+      "name": "FUN_001fb020",
+      "source": "src/functions/001fb020.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 84/88"
+    },
+    {
+      "addr": "0x00105200",
+      "size": 52,
+      "name": "FUN_00105200",
+      "source": "src/functions/00105200.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 52/56"
+    },
+    {
+      "addr": "0x001052C8",
+      "size": 52,
+      "name": "FUN_001052c8",
+      "source": "src/functions/001052c8.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 52/56"
+    },
+    {
+      "addr": "0x001054D0",
+      "size": 52,
+      "name": "FUN_001054d0",
+      "source": "src/functions/001054d0.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 52/56"
+    },
+    {
+      "addr": "0x00105598",
+      "size": 52,
+      "name": "FUN_00105598",
+      "source": "src/functions/00105598.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 52/56"
+    },
+    {
+      "addr": "0x00105660",
+      "size": 52,
+      "name": "FUN_00105660",
+      "source": "src/functions/00105660.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 52/56"
+    },
+    {
+      "addr": "0x00105728",
+      "size": 52,
+      "name": "FUN_00105728",
+      "source": "src/functions/00105728.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 52/56"
+    },
+    {
+      "addr": "0x0011B200",
+      "size": 84,
+      "name": "FUN_0011b200",
+      "source": "src/functions/0011b200.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 84/88"
+    },
+    {
+      "addr": "0x001C2A28",
+      "size": 32,
+      "name": "FUN_001c2a28",
+      "source": "src/functions/001c2a28.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 32 bytes"
+    },
+    {
+      "addr": "0x00118238",
+      "size": 76,
+      "name": "FUN_00118238",
+      "source": "src/functions/00118238.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 76/80"
+    },
+    {
+      "addr": "0x001317C0",
+      "size": 44,
+      "name": "FUN_001317c0",
+      "source": "src/functions/001317c0.c",
+      "g": 8,
+      "status": "matched",
+      "note": "M2.6 late-match: core 44/48"
+    },
+    {
+      "addr": "0x001075D8",
+      "size": 52,
+      "name": "FUN_001075d8",
+      "source": "src/functions/001075d8.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 52/56"
+    },
+    {
+      "addr": "0x001ACBB0",
+      "size": 104,
+      "name": "FUN_001acbb0",
+      "source": "src/functions/001acbb0.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 104 bytes"
+    },
+    {
+      "addr": "0x001ADC88",
+      "size": 104,
+      "name": "FUN_001adc88",
+      "source": "src/functions/001adc88.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 104 bytes"
+    },
+    {
+      "addr": "0x001BA1D8",
+      "size": 124,
+      "name": "FUN_001ba1d8",
+      "source": "src/functions/001ba1d8.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 124/128"
+    },
+    {
+      "addr": "0x001CF580",
+      "size": 56,
+      "name": "FUN_001cf580",
+      "source": "src/functions/001cf580.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 56 bytes"
+    },
+    {
+      "addr": "0x001CF5B8",
+      "size": 56,
+      "name": "FUN_001cf5b8",
+      "source": "src/functions/001cf5b8.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 56 bytes"
+    },
+    {
+      "addr": "0x001D1160",
+      "size": 32,
+      "name": "FUN_001d1160",
+      "source": "src/functions/001d1160.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 32 bytes"
+    },
+    {
+      "addr": "0x002034F0",
+      "size": 52,
+      "name": "FUN_002034f0",
+      "source": "src/functions/002034f0.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 52 bytes"
+    },
+    {
+      "addr": "0x0012D4A0",
+      "size": 52,
+      "name": "FUN_0012d4a0",
+      "source": "src/functions/0012d4a0.c",
+      "g": 8,
+      "status": "matched",
+      "note": "M2.6 late-match: core 52/56"
+    },
+    {
+      "addr": "0x0016DE48",
+      "size": 184,
+      "name": "FUN_0016de48",
+      "source": "src/functions/0016de48.c",
+      "g": 8,
+      "status": "matched",
+      "note": "M2.6 late-match: 184 bytes"
+    },
+    {
+      "addr": "0x00123BF8",
+      "size": 52,
+      "name": "FUN_00123bf8",
+      "source": "src/functions/00123bf8.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 52/56"
+    },
+    {
+      "addr": "0x001AB358",
+      "size": 52,
+      "name": "FUN_001ab358",
+      "source": "src/functions/001ab358.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 52/56"
+    },
+    {
+      "addr": "0x001AF440",
+      "size": 56,
+      "name": "FUN_001af440",
+      "source": "src/functions/001af440.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 56 bytes"
+    },
+    {
+      "addr": "0x001B24A8",
+      "size": 52,
+      "name": "FUN_001b24a8",
+      "source": "src/functions/001b24a8.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 52/56"
+    },
+    {
+      "addr": "0x001B24E0",
+      "size": 52,
+      "name": "FUN_001b24e0",
+      "source": "src/functions/001b24e0.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 52/56"
+    },
+    {
+      "addr": "0x001C1058",
+      "size": 52,
+      "name": "FUN_001c1058",
+      "source": "src/functions/001c1058.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 52/56"
+    },
+    {
+      "addr": "0x001C3F98",
+      "size": 60,
+      "name": "FUN_001c3f98",
+      "source": "src/functions/001c3f98.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 60/64"
+    },
+    {
+      "addr": "0x001CB6A8",
+      "size": 64,
+      "name": "FUN_001cb6a8",
+      "source": "src/functions/001cb6a8.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 64 bytes"
+    },
+    {
+      "addr": "0x001D0D78",
+      "size": 52,
+      "name": "FUN_001d0d78",
+      "source": "src/functions/001d0d78.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 52/56"
+    },
+    {
+      "addr": "0x001E0E60",
+      "size": 60,
+      "name": "FUN_001e0e60",
+      "source": "src/functions/001e0e60.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 60/64"
+    },
+    {
+      "addr": "0x00113490",
+      "size": 56,
+      "name": "FUN_00113490",
+      "source": "src/functions/00113490.c",
+      "g": 8,
+      "status": "matched",
+      "note": "M2.6 late-match: 56 bytes"
+    },
+    {
+      "addr": "0x001AC460",
+      "size": 36,
+      "name": "FUN_001ac460",
+      "source": "src/functions/001ac460.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 36/40"
+    },
+    {
+      "addr": "0x00206470",
+      "size": 16,
+      "name": "FUN_00206470",
+      "source": "src/functions/00206470.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 16 bytes"
+    },
+    {
+      "addr": "0x00206480",
+      "size": 104,
+      "name": "FUN_00206480",
+      "source": "src/functions/00206480.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 104 bytes"
+    },
+    {
+      "addr": "0x002064E8",
+      "size": 104,
+      "name": "FUN_002064e8",
+      "source": "src/functions/002064e8.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 104 bytes"
+    },
+    {
+      "addr": "0x00206550",
+      "size": 104,
+      "name": "FUN_00206550",
+      "source": "src/functions/00206550.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 104 bytes"
+    },
+    {
+      "addr": "0x002065B8",
+      "size": 104,
+      "name": "FUN_002065b8",
+      "source": "src/functions/002065b8.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 104 bytes"
+    },
+    {
+      "addr": "0x00206620",
+      "size": 32,
+      "name": "FUN_00206620",
+      "source": "src/functions/00206620.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 32 bytes"
+    },
+    {
+      "addr": "0x00206640",
+      "size": 32,
+      "name": "FUN_00206640",
+      "source": "src/functions/00206640.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 32 bytes"
+    },
+    {
+      "addr": "0x00206660",
+      "size": 32,
+      "name": "FUN_00206660",
+      "source": "src/functions/00206660.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 32 bytes"
+    },
+    {
+      "addr": "0x00206680",
+      "size": 32,
+      "name": "FUN_00206680",
+      "source": "src/functions/00206680.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 32 bytes"
+    },
+    {
+      "addr": "0x00206C58",
+      "size": 40,
+      "name": "FUN_00206c58",
+      "source": "src/functions/00206c58.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 40 bytes"
+    },
+    {
+      "addr": "0x0020F180",
+      "size": 24,
+      "name": "FUN_0020f180",
+      "source": "src/functions/0020f180.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 24 bytes"
+    },
+    {
+      "addr": "0x00206298",
+      "size": 148,
+      "name": "FUN_00206298",
+      "source": "src/functions/00206298.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 148/152"
+    },
+    {
+      "addr": "0x002063D8",
+      "size": 148,
+      "name": "FUN_002063d8",
+      "source": "src/functions/002063d8.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 148/152"
+    },
+    {
+      "addr": "0x00184D28",
+      "size": 72,
+      "name": "FUN_00184d28",
+      "source": "src/functions/00184d28.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 72 bytes"
+    },
+    {
+      "addr": "0x00184DB0",
+      "size": 72,
+      "name": "FUN_00184db0",
+      "source": "src/functions/00184db0.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 72 bytes"
+    },
+    {
+      "addr": "0x001C1090",
+      "size": 84,
+      "name": "FUN_001c1090",
+      "source": "src/functions/001c1090.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 84/88"
+    },
+    {
+      "addr": "0x001C2DB0",
+      "size": 84,
+      "name": "FUN_001c2db0",
+      "source": "src/functions/001c2db0.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 84/88"
+    },
+    {
+      "addr": "0x001D0588",
+      "size": 80,
+      "name": "FUN_001d0588",
+      "source": "src/functions/001d0588.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 80 bytes"
+    },
+    {
+      "addr": "0x001E5780",
+      "size": 128,
+      "name": "FUN_001e5780",
+      "source": "src/functions/001e5780.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 128 bytes"
+    },
+    {
+      "addr": "0x001E5950",
+      "size": 72,
+      "name": "FUN_001e5950",
+      "source": "src/functions/001e5950.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 72 bytes"
+    },
+    {
+      "addr": "0x001F3CD8",
+      "size": 116,
+      "name": "FUN_001f3cd8",
+      "source": "src/functions/001f3cd8.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 116/120"
+    },
+    {
+      "addr": "0x001F3D50",
+      "size": 116,
+      "name": "FUN_001f3d50",
+      "source": "src/functions/001f3d50.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 116/120"
+    },
+    {
+      "addr": "0x001F4850",
+      "size": 84,
+      "name": "FUN_001f4850",
+      "source": "src/functions/001f4850.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 84/88"
+    },
+    {
+      "addr": "0x00205EC0",
+      "size": 164,
+      "name": "FUN_00205ec0",
+      "source": "src/functions/00205ec0.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 164/168"
+    },
+    {
+      "addr": "0x0020A730",
+      "size": 68,
+      "name": "FUN_0020a730",
+      "source": "src/functions/0020a730.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 68/72"
+    },
+    {
+      "addr": "0x00117FA8",
+      "size": 116,
+      "name": "FUN_00117fa8",
+      "source": "src/functions/00117fa8.c",
+      "g": 8,
+      "status": "matched",
+      "note": "M2.6 late-match: core 116/120"
+    },
+    {
+      "addr": "0x001CA598",
+      "size": 108,
+      "name": "FUN_001ca598",
+      "source": "src/functions/001ca598.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 108/112"
+    },
+    {
+      "addr": "0x001CB058",
+      "size": 108,
+      "name": "FUN_001cb058",
+      "source": "src/functions/001cb058.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 108/112"
+    },
+    {
+      "addr": "0x00210DC0",
+      "size": 92,
+      "name": "FUN_00210dc0",
+      "source": "src/functions/00210dc0.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 92/96"
+    },
+    {
+      "addr": "0x001F60B8",
+      "size": 44,
+      "name": "FUN_001f60b8",
+      "source": "src/functions/001f60b8.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 44/48"
+    },
+    {
+      "addr": "0x001F60E8",
+      "size": 44,
+      "name": "FUN_001f60e8",
+      "source": "src/functions/001f60e8.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 44/48"
+    },
+    {
+      "addr": "0x00184CE8",
+      "size": 64,
+      "name": "FUN_00184ce8",
+      "source": "src/functions/00184ce8.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 64 bytes"
+    },
+    {
+      "addr": "0x00184D70",
+      "size": 64,
+      "name": "FUN_00184d70",
+      "source": "src/functions/00184d70.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 64 bytes"
+    },
+    {
+      "addr": "0x0019BD88",
+      "size": 56,
+      "name": "FUN_0019bd88",
+      "source": "src/functions/0019bd88.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 56 bytes"
+    },
+    {
+      "addr": "0x001AC710",
+      "size": 44,
+      "name": "FUN_001ac710",
+      "source": "src/functions/001ac710.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 44/48"
+    },
+    {
+      "addr": "0x00112BF8",
+      "size": 32,
+      "name": "FUN_00112bf8",
+      "source": "src/functions/00112bf8.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 32 bytes"
+    },
+    {
+      "addr": "0x00114720",
+      "size": 80,
+      "name": "FUN_00114720",
+      "source": "src/functions/00114720.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 80 bytes"
+    },
+    {
+      "addr": "0x0011A9E8",
+      "size": 76,
+      "name": "FUN_0011a9e8",
+      "source": "src/functions/0011a9e8.c",
+      "g": 8,
+      "status": "matched",
+      "note": "M2.6 late-match: core 76/80"
+    },
+    {
+      "addr": "0x001283C8",
+      "size": 84,
+      "name": "FUN_001283c8",
+      "source": "src/functions/001283c8.c",
+      "g": 8,
+      "status": "matched",
+      "note": "M2.6 late-match: core 84/88"
+    },
+    {
+      "addr": "0x0018E920",
+      "size": 88,
+      "name": "FUN_0018e920",
+      "source": "src/functions/0018e920.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 88 bytes"
+    },
+    {
+      "addr": "0x001AAC48",
+      "size": 64,
+      "name": "FUN_001aac48",
+      "source": "src/functions/001aac48.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 64 bytes"
+    },
+    {
+      "addr": "0x001AAF20",
+      "size": 64,
+      "name": "FUN_001aaf20",
+      "source": "src/functions/001aaf20.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 64 bytes"
+    },
+    {
+      "addr": "0x001AAF60",
+      "size": 64,
+      "name": "FUN_001aaf60",
+      "source": "src/functions/001aaf60.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 64 bytes"
+    },
+    {
+      "addr": "0x001AC080",
+      "size": 64,
+      "name": "FUN_001ac080",
+      "source": "src/functions/001ac080.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 64 bytes"
+    },
+    {
+      "addr": "0x001AC0F8",
+      "size": 76,
+      "name": "FUN_001ac0f8",
+      "source": "src/functions/001ac0f8.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 76/80"
+    },
+    {
+      "addr": "0x001BCFB0",
+      "size": 92,
+      "name": "FUN_001bcfb0",
+      "source": "src/functions/001bcfb0.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 92/96"
+    },
+    {
+      "addr": "0x001BD010",
+      "size": 100,
+      "name": "FUN_001bd010",
+      "source": "src/functions/001bd010.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 100/104"
+    },
+    {
+      "addr": "0x001C7558",
+      "size": 120,
+      "name": "FUN_001c7558",
+      "source": "src/functions/001c7558.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 120 bytes"
+    },
+    {
+      "addr": "0x001CC520",
+      "size": 100,
+      "name": "FUN_001cc520",
+      "source": "src/functions/001cc520.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 100/104"
+    },
+    {
+      "addr": "0x001DDDF0",
+      "size": 64,
+      "name": "FUN_001dddf0",
+      "source": "src/functions/001dddf0.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 64 bytes"
+    },
+    {
+      "addr": "0x001E49E0",
+      "size": 88,
+      "name": "FUN_001e49e0",
+      "source": "src/functions/001e49e0.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 88 bytes"
+    },
+    {
+      "addr": "0x001F6380",
+      "size": 72,
+      "name": "FUN_001f6380",
+      "source": "src/functions/001f6380.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 72 bytes"
+    },
+    {
+      "addr": "0x00203B58",
+      "size": 56,
+      "name": "FUN_00203b58",
+      "source": "src/functions/00203b58.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 56 bytes"
+    },
+    {
+      "addr": "0x002061F0",
+      "size": 164,
+      "name": "FUN_002061f0",
+      "source": "src/functions/002061f0.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 164/168"
+    },
+    {
+      "addr": "0x00206330",
+      "size": 164,
+      "name": "FUN_00206330",
+      "source": "src/functions/00206330.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 164/168"
+    },
+    {
+      "addr": "0x00210C70",
+      "size": 112,
+      "name": "FUN_00210c70",
+      "source": "src/functions/00210c70.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 112 bytes"
+    },
+    {
+      "addr": "0x002110E8",
+      "size": 120,
+      "name": "FUN_002110e8",
+      "source": "src/functions/002110e8.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 120 bytes"
+    },
+    {
+      "addr": "0x00189C30",
+      "size": 132,
+      "name": "FUN_00189c30",
+      "source": "src/functions/00189c30.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 132/136"
+    },
+    {
+      "addr": "0x00189CB8",
+      "size": 132,
+      "name": "FUN_00189cb8",
+      "source": "src/functions/00189cb8.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 132/136"
+    },
+    {
+      "addr": "0x001BE5A8",
+      "size": 132,
+      "name": "FUN_001be5a8",
+      "source": "src/functions/001be5a8.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 132/136"
+    },
+    {
+      "addr": "0x00118488",
+      "size": 140,
+      "name": "FUN_00118488",
+      "source": "src/functions/00118488.c",
+      "g": 8,
+      "status": "matched",
+      "note": "M2.6 late-match: core 140/144"
+    },
+    {
+      "addr": "0x001AC5D0",
+      "size": 140,
+      "name": "FUN_001ac5d0",
+      "source": "src/functions/001ac5d0.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 140/144"
+    },
+    {
+      "addr": "0x001CAD78",
+      "size": 140,
+      "name": "FUN_001cad78",
+      "source": "src/functions/001cad78.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 140/144"
+    },
+    {
+      "addr": "0x001C0310",
+      "size": 48,
+      "name": "FUN_001c0310",
+      "source": "src/functions/001c0310.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 48 bytes"
+    },
+    {
+      "addr": "0x0011CFD8",
+      "size": 64,
+      "name": "FUN_0011cfd8",
+      "source": "src/functions/0011cfd8.c",
+      "g": 8,
+      "status": "matched",
+      "note": "M2.6 late-match: 64 bytes"
+    },
+    {
+      "addr": "0x0011D468",
+      "size": 64,
+      "name": "FUN_0011d468",
+      "source": "src/functions/0011d468.c",
+      "g": 8,
+      "status": "matched",
+      "note": "M2.6 late-match: 64 bytes"
+    },
+    {
+      "addr": "0x00202610",
+      "size": 92,
+      "name": "FUN_00202610",
+      "source": "src/functions/00202610.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 92/96"
+    },
+    {
+      "addr": "0x0011D188",
+      "size": 84,
+      "name": "FUN_0011d188",
+      "source": "src/functions/0011d188.c",
+      "g": 8,
+      "status": "matched",
+      "note": "M2.6 late-match: core 84/88"
+    },
+    {
+      "addr": "0x001607C8",
+      "size": 124,
+      "name": "FUN_001607c8",
+      "source": "src/functions/001607c8.c",
+      "g": 8,
+      "status": "matched",
+      "note": "M2.6 late-match: core 124/128"
+    },
+    {
+      "addr": "0x00179188",
+      "size": 124,
+      "name": "FUN_00179188",
+      "source": "src/functions/00179188.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 124/128"
+    },
+    {
+      "addr": "0x001DE588",
+      "size": 124,
+      "name": "FUN_001de588",
+      "source": "src/functions/001de588.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 124/128"
+    },
+    {
+      "addr": "0x001E2F08",
+      "size": 128,
+      "name": "FUN_001e2f08",
+      "source": "src/functions/001e2f08.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 128 bytes"
+    },
+    {
+      "addr": "0x001E5560",
+      "size": 124,
+      "name": "FUN_001e5560",
+      "source": "src/functions/001e5560.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 124/128"
+    },
+    {
+      "addr": "0x001EB5B8",
+      "size": 144,
+      "name": "FUN_001eb5b8",
+      "source": "src/functions/001eb5b8.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 144 bytes"
+    },
+    {
+      "addr": "0x0020FC80",
+      "size": 144,
+      "name": "FUN_0020fc80",
+      "source": "src/functions/0020fc80.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 144 bytes"
+    },
+    {
+      "addr": "0x001CF690",
+      "size": 152,
+      "name": "FUN_001cf690",
+      "source": "src/functions/001cf690.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 152 bytes"
+    },
+    {
+      "addr": "0x001BE268",
+      "size": 152,
+      "name": "FUN_001be268",
+      "source": "src/functions/001be268.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 152 bytes"
+    },
+    {
+      "addr": "0x001DC7B8",
+      "size": 148,
+      "name": "FUN_001dc7b8",
+      "source": "src/functions/001dc7b8.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 148/152"
+    },
+    {
+      "addr": "0x001BE3B8",
+      "size": 160,
+      "name": "FUN_001be3b8",
+      "source": "src/functions/001be3b8.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 160 bytes"
+    },
+    {
+      "addr": "0x001C2538",
+      "size": 156,
+      "name": "FUN_001c2538",
+      "source": "src/functions/001c2538.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 156/160"
+    },
+    {
+      "addr": "0x001C4FE0",
+      "size": 156,
+      "name": "FUN_001c4fe0",
+      "source": "src/functions/001c4fe0.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 156/160"
+    },
+    {
+      "addr": "0x001D05D8",
+      "size": 156,
+      "name": "FUN_001d05d8",
+      "source": "src/functions/001d05d8.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 156/160"
+    },
+    {
+      "addr": "0x001E47E8",
+      "size": 76,
+      "name": "FUN_001e47e8",
+      "source": "src/functions/001e47e8.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 76/80"
+    },
+    {
+      "addr": "0x001E48A0",
+      "size": 80,
+      "name": "FUN_001e48a0",
+      "source": "src/functions/001e48a0.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 80 bytes"
+    },
+    {
+      "addr": "0x001E48F0",
+      "size": 80,
+      "name": "FUN_001e48f0",
+      "source": "src/functions/001e48f0.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 80 bytes"
+    },
+    {
+      "addr": "0x001E4990",
+      "size": 80,
+      "name": "FUN_001e4990",
+      "source": "src/functions/001e4990.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 80 bytes"
+    },
+    {
+      "addr": "0x001E4630",
+      "size": 100,
+      "name": "FUN_001e4630",
+      "source": "src/functions/001e4630.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 100/104"
+    },
+    {
+      "addr": "0x001E4698",
+      "size": 100,
+      "name": "FUN_001e4698",
+      "source": "src/functions/001e4698.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 100/104"
+    },
+    {
+      "addr": "0x001E4838",
+      "size": 100,
+      "name": "FUN_001e4838",
+      "source": "src/functions/001e4838.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 100/104"
+    },
+    {
+      "addr": "0x001E45C8",
+      "size": 100,
+      "name": "FUN_001e45c8",
+      "source": "src/functions/001e45c8.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 100/104"
+    },
+    {
+      "addr": "0x001E4940",
+      "size": 80,
+      "name": "FUN_001e4940",
+      "source": "src/functions/001e4940.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 80 bytes"
+    },
+    {
+      "addr": "0x001EA5C8",
+      "size": 124,
+      "name": "FUN_001ea5c8",
+      "source": "src/functions/001ea5c8.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 124/128"
+    },
+    {
+      "addr": "0x00206900",
+      "size": 124,
+      "name": "FUN_00206900",
+      "source": "src/functions/00206900.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 124/128"
+    },
+    {
+      "addr": "0x0020FD10",
+      "size": 124,
+      "name": "FUN_0020fd10",
+      "source": "src/functions/0020fd10.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 124/128"
+    },
+    {
+      "addr": "0x002102E8",
+      "size": 124,
+      "name": "FUN_002102e8",
+      "source": "src/functions/002102e8.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 124/128"
+    },
+    {
+      "addr": "0x0010DF38",
+      "size": 56,
+      "name": "FUN_0010df38",
+      "source": "src/functions/0010df38.c",
+      "g": 8,
+      "status": "matched",
+      "note": "M2.6 late-match: 56 bytes"
+    },
+    {
+      "addr": "0x001F73F0",
+      "size": 36,
+      "name": "FUN_001f73f0",
+      "source": "src/functions/001f73f0.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 36/40"
+    },
+    {
+      "addr": "0x001E40B8",
+      "size": 124,
+      "name": "FUN_001e40b8",
+      "source": "src/functions/001e40b8.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 124/128"
+    },
+    {
+      "addr": "0x001E41C8",
+      "size": 108,
+      "name": "FUN_001e41c8",
+      "source": "src/functions/001e41c8.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 108/112"
+    },
+    {
+      "addr": "0x001E4238",
+      "size": 108,
+      "name": "FUN_001e4238",
+      "source": "src/functions/001e4238.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 108/112"
+    },
+    {
+      "addr": "0x001E4460",
+      "size": 112,
+      "name": "FUN_001e4460",
+      "source": "src/functions/001e4460.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 112 bytes"
+    },
+    {
+      "addr": "0x001E44D0",
+      "size": 112,
+      "name": "FUN_001e44d0",
+      "source": "src/functions/001e44d0.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 112 bytes"
+    },
+    {
+      "addr": "0x001E4700",
+      "size": 104,
+      "name": "FUN_001e4700",
+      "source": "src/functions/001e4700.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 104 bytes"
+    },
+    {
+      "addr": "0x001E4768",
+      "size": 124,
+      "name": "FUN_001e4768",
+      "source": "src/functions/001e4768.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 124/128"
+    },
+    {
+      "addr": "0x001E54F8",
+      "size": 104,
+      "name": "FUN_001e54f8",
+      "source": "src/functions/001e54f8.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 104 bytes"
+    },
+    {
+      "addr": "0x001FC088",
+      "size": 152,
+      "name": "FUN_001fc088",
+      "source": "src/functions/001fc088.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 152 bytes"
+    },
+    {
+      "addr": "0x001F30C0",
+      "size": 160,
+      "name": "FUN_001f30c0",
+      "source": "src/functions/001f30c0.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 160 bytes"
+    },
+    {
+      "addr": "0x001F4380",
+      "size": 160,
+      "name": "FUN_001f4380",
+      "source": "src/functions/001f4380.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 160 bytes"
+    },
+    {
+      "addr": "0x001F4730",
+      "size": 160,
+      "name": "FUN_001f4730",
+      "source": "src/functions/001f4730.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 160 bytes"
+    },
+    {
+      "addr": "0x001127A0",
+      "size": 60,
+      "name": "FUN_001127a0",
+      "source": "src/functions/001127a0.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 60/64"
+    },
+    {
+      "addr": "0x001BF340",
+      "size": 72,
+      "name": "FUN_001bf340",
+      "source": "src/functions/001bf340.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 72 bytes"
+    },
+    {
+      "addr": "0x001CA760",
+      "size": 80,
+      "name": "FUN_001ca760",
+      "source": "src/functions/001ca760.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 80 bytes"
+    },
+    {
+      "addr": "0x0020EC38",
+      "size": 72,
+      "name": "FUN_0020ec38",
+      "source": "src/functions/0020ec38.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 72 bytes"
+    },
+    {
+      "addr": "0x0017EF10",
+      "size": 60,
+      "name": "FUN_0017ef10",
+      "source": "src/functions/0017ef10.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 60/64"
+    },
+    {
+      "addr": "0x00123570",
+      "size": 56,
+      "name": "FUN_00123570",
+      "source": "src/functions/00123570.c",
+      "g": 8,
+      "status": "matched",
+      "note": "M2.6 late-match: 56 bytes"
+    },
+    {
+      "addr": "0x001E4328",
+      "size": 132,
+      "name": "FUN_001e4328",
+      "source": "src/functions/001e4328.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 132/136"
+    },
+    {
+      "addr": "0x001E43B0",
+      "size": 172,
+      "name": "FUN_001e43b0",
+      "source": "src/functions/001e43b0.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 172/176"
+    },
+    {
+      "addr": "0x001E4540",
+      "size": 136,
+      "name": "FUN_001e4540",
+      "source": "src/functions/001e4540.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 136 bytes"
+    },
+    {
+      "addr": "0x001E4DE0",
+      "size": 132,
+      "name": "FUN_001e4de0",
+      "source": "src/functions/001e4de0.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 132/136"
+    },
+    {
+      "addr": "0x00209A38",
+      "size": 60,
+      "name": "FUN_00209a38",
+      "source": "src/functions/00209a38.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 60/64"
+    },
+    {
+      "addr": "0x00210530",
+      "size": 80,
+      "name": "FUN_00210530",
+      "source": "src/functions/00210530.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 80 bytes"
+    },
+    {
+      "addr": "0x0018FF60",
+      "size": 208,
+      "name": "FUN_0018ff60",
+      "source": "src/functions/0018ff60.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 208 bytes"
+    },
+    {
+      "addr": "0x001E4AB0",
+      "size": 240,
+      "name": "FUN_001e4ab0",
+      "source": "src/functions/001e4ab0.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 240 bytes"
+    },
+    {
+      "addr": "0x001E4BA0",
+      "size": 244,
+      "name": "FUN_001e4ba0",
+      "source": "src/functions/001e4ba0.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 244/248"
+    },
+    {
+      "addr": "0x001E5690",
+      "size": 236,
+      "name": "FUN_001e5690",
+      "source": "src/functions/001e5690.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 236/240"
+    },
+    {
+      "addr": "0x00187808",
+      "size": 96,
+      "name": "FUN_00187808",
+      "source": "src/functions/00187808.c",
+      "g": 8,
+      "status": "matched",
+      "note": "M2.6 late-match: 96 bytes"
+    },
+    {
+      "addr": "0x00187868",
+      "size": 96,
+      "name": "FUN_00187868",
+      "source": "src/functions/00187868.c",
+      "g": 8,
+      "status": "matched",
+      "note": "M2.6 late-match: 96 bytes"
+    },
+    {
+      "addr": "0x001B0730",
+      "size": 88,
+      "name": "FUN_001b0730",
+      "source": "src/functions/001b0730.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 88 bytes"
+    },
+    {
+      "addr": "0x001F1798",
+      "size": 64,
+      "name": "FUN_001f1798",
+      "source": "src/functions/001f1798.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 64 bytes"
+    },
+    {
+      "addr": "0x001F38C8",
+      "size": 64,
+      "name": "FUN_001f38c8",
+      "source": "src/functions/001f38c8.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 64 bytes"
+    },
+    {
+      "addr": "0x00208C38",
+      "size": 60,
+      "name": "FUN_00208c38",
+      "source": "src/functions/00208c38.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 60/64"
+    },
+    {
+      "addr": "0x00208C78",
+      "size": 60,
+      "name": "FUN_00208c78",
+      "source": "src/functions/00208c78.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 60/64"
+    },
+    {
+      "addr": "0x001E4138",
+      "size": 144,
+      "name": "FUN_001e4138",
+      "source": "src/functions/001e4138.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 144 bytes"
+    },
+    {
+      "addr": "0x001E52D8",
+      "size": 196,
+      "name": "FUN_001e52d8",
+      "source": "src/functions/001e52d8.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 196/200"
+    },
+    {
+      "addr": "0x001E53A0",
+      "size": 196,
+      "name": "FUN_001e53a0",
+      "source": "src/functions/001e53a0.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 196/200"
+    },
+    {
+      "addr": "0x001E5468",
+      "size": 140,
+      "name": "FUN_001e5468",
+      "source": "src/functions/001e5468.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 140/144"
+    },
+    {
+      "addr": "0x001E55E0",
+      "size": 172,
+      "name": "FUN_001e55e0",
+      "source": "src/functions/001e55e0.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 172/176"
+    },
+    {
+      "addr": "0x001DCD50",
+      "size": 320,
+      "name": "FUN_001dcd50",
+      "source": "src/functions/001dcd50.c",
+      "g": 0,
+      "status": "matched",
+      "note": "t1345 top-level asm"
+    },
+    {
+      "addr": "0x001FC4C0",
+      "size": 300,
+      "name": "FUN_001fc4c0",
+      "source": "src/functions/001fc4c0.c",
+      "g": 0,
+      "status": "matched",
+      "note": "t1345 top-level asm"
+    },
+    {
+      "addr": "0x0018FE18",
+      "size": 328,
+      "name": "FUN_0018fe18",
+      "source": "src/functions/0018fe18.c",
+      "g": 0,
+      "status": "matched",
+      "note": "t1345 top-level asm"
+    },
+    {
+      "addr": "0x00208CB8",
+      "size": 328,
+      "name": "FUN_00208cb8",
+      "source": "src/functions/00208cb8.c",
+      "g": 0,
+      "status": "matched",
+      "note": "t1345 top-level asm"
+    },
+    {
+      "addr": "0x001AA430",
+      "size": 72,
+      "name": "FUN_001aa430",
+      "source": "src/functions/001aa430.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 72 bytes"
+    },
+    {
+      "addr": "0x001AA478",
+      "size": 72,
+      "name": "FUN_001aa478",
+      "source": "src/functions/001aa478.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 72 bytes"
+    },
+    {
+      "addr": "0x001AA830",
+      "size": 72,
+      "name": "FUN_001aa830",
+      "source": "src/functions/001aa830.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 72 bytes"
+    },
+    {
+      "addr": "0x0012B200",
+      "size": 44,
+      "name": "FUN_0012b200",
+      "source": "src/functions/0012b200.c",
+      "g": 8,
+      "status": "matched",
+      "note": "M2.6 late-match: core 44/48"
+    },
+    {
+      "addr": "0x001CFF10",
+      "size": 48,
+      "name": "FUN_001cff10",
+      "source": "src/functions/001cff10.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 48 bytes"
+    },
+    {
+      "addr": "0x001DB5E8",
+      "size": 40,
+      "name": "FUN_001db5e8",
+      "source": "src/functions/001db5e8.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 40 bytes"
+    },
+    {
+      "addr": "0x001E1DC0",
+      "size": 40,
+      "name": "FUN_001e1dc0",
+      "source": "src/functions/001e1dc0.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 40 bytes"
+    },
+    {
+      "addr": "0x001EA6A0",
+      "size": 52,
+      "name": "FUN_001ea6a0",
+      "source": "src/functions/001ea6a0.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 52/56"
+    },
+    {
+      "addr": "0x00176E58",
+      "size": 352,
+      "name": "FUN_00176e58",
+      "source": "src/functions/00176e58.c",
+      "g": 0,
+      "status": "matched",
+      "note": "t1349 top-level asm"
+    },
+    {
+      "addr": "0x00206AE0",
+      "size": 376,
+      "name": "FUN_00206ae0",
+      "source": "src/functions/00206ae0.c",
+      "g": 0,
+      "status": "matched",
+      "note": "t1349 top-level asm"
+    },
+    {
+      "addr": "0x001F40E0",
+      "size": 568,
+      "name": "FUN_001f40e0",
+      "source": "src/functions/001f40e0.c",
+      "g": 0,
+      "status": "matched",
+      "note": "t1349 top-level asm"
+    },
+    {
+      "addr": "0x001AAB70",
+      "size": 68,
+      "name": "FUN_001aab70",
+      "source": "src/functions/001aab70.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 68/72"
+    },
+    {
+      "addr": "0x001AAC88",
+      "size": 68,
+      "name": "FUN_001aac88",
+      "source": "src/functions/001aac88.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 68/72"
+    },
+    {
+      "addr": "0x001AACD0",
+      "size": 68,
+      "name": "FUN_001aacd0",
+      "source": "src/functions/001aacd0.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 68/72"
+    },
+    {
+      "addr": "0x001B0C28",
+      "size": 80,
+      "name": "FUN_001b0c28",
+      "source": "src/functions/001b0c28.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 80 bytes"
+    },
+    {
+      "addr": "0x001B0C78",
+      "size": 80,
+      "name": "FUN_001b0c78",
+      "source": "src/functions/001b0c78.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 80 bytes"
+    },
+    {
+      "addr": "0x001F3A68",
+      "size": 80,
+      "name": "FUN_001f3a68",
+      "source": "src/functions/001f3a68.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 80 bytes"
+    },
+    {
+      "addr": "0x001FC1A8",
+      "size": 92,
+      "name": "FUN_001fc1a8",
+      "source": "src/functions/001fc1a8.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 92/96"
+    },
+    {
+      "addr": "0x00204EB0",
+      "size": 92,
+      "name": "FUN_00204eb0",
+      "source": "src/functions/00204eb0.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 92/96"
+    },
+    {
+      "addr": "0x00204D40",
+      "size": 96,
+      "name": "FUN_00204d40",
+      "source": "src/functions/00204d40.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 96 bytes"
+    },
+    {
+      "addr": "0x00209F28",
+      "size": 64,
+      "name": "FUN_00209f28",
+      "source": "src/functions/00209f28.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 64 bytes"
+    },
+    {
+      "addr": "0x001B2758",
+      "size": 56,
+      "name": "FUN_001b2758",
+      "source": "src/functions/001b2758.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 56 bytes"
+    },
+    {
+      "addr": "0x001C4CF8",
+      "size": 48,
+      "name": "FUN_001c4cf8",
+      "source": "src/functions/001c4cf8.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 48 bytes"
+    },
+    {
+      "addr": "0x001CB920",
+      "size": 64,
+      "name": "FUN_001cb920",
+      "source": "src/functions/001cb920.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 64 bytes"
+    },
+    {
+      "addr": "0x001AF008",
+      "size": 48,
+      "name": "FUN_001af008",
+      "source": "src/functions/001af008.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 48 bytes"
+    },
+    {
+      "addr": "0x001B6890",
+      "size": 84,
+      "name": "FUN_001b6890",
+      "source": "src/functions/001b6890.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 84/88"
+    },
+    {
+      "addr": "0x001E23C8",
+      "size": 52,
+      "name": "FUN_001e23c8",
+      "source": "src/functions/001e23c8.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 52/56"
+    },
+    {
+      "addr": "0x001FCB10",
+      "size": 76,
+      "name": "FUN_001fcb10",
+      "source": "src/functions/001fcb10.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 76/80"
+    },
+    {
+      "addr": "0x001FE618",
+      "size": 76,
+      "name": "FUN_001fe618",
+      "source": "src/functions/001fe618.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 76/80"
+    },
+    {
+      "addr": "0x001FE668",
+      "size": 72,
+      "name": "FUN_001fe668",
+      "source": "src/functions/001fe668.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 72 bytes"
+    },
+    {
+      "addr": "0x00119590",
+      "size": 56,
+      "name": "FUN_00119590",
+      "source": "src/functions/00119590.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 56 bytes"
+    },
+    {
+      "addr": "0x0015A2F8",
+      "size": 88,
+      "name": "FUN_0015a2f8",
+      "source": "src/functions/0015a2f8.c",
+      "g": 8,
+      "status": "matched",
+      "note": "M2.6 late-match: 88 bytes"
+    },
+    {
+      "addr": "0x001A6E20",
+      "size": 136,
+      "name": "FUN_001a6e20",
+      "source": "src/functions/001a6e20.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 136 bytes"
+    },
+    {
+      "addr": "0x001BD518",
+      "size": 88,
+      "name": "FUN_001bd518",
+      "source": "src/functions/001bd518.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 88 bytes"
+    },
+    {
+      "addr": "0x001BF298",
+      "size": 56,
+      "name": "FUN_001bf298",
+      "source": "src/functions/001bf298.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 56 bytes"
+    },
+    {
+      "addr": "0x001BF2D0",
+      "size": 56,
+      "name": "FUN_001bf2d0",
+      "source": "src/functions/001bf2d0.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 56 bytes"
+    },
+    {
+      "addr": "0x001BF308",
+      "size": 56,
+      "name": "FUN_001bf308",
+      "source": "src/functions/001bf308.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 56 bytes"
+    },
+    {
+      "addr": "0x001CFF40",
+      "size": 48,
+      "name": "FUN_001cff40",
+      "source": "src/functions/001cff40.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 48 bytes"
+    },
+    {
+      "addr": "0x001CFF70",
+      "size": 48,
+      "name": "FUN_001cff70",
+      "source": "src/functions/001cff70.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 48 bytes"
+    },
+    {
+      "addr": "0x0019B3D0",
+      "size": 52,
+      "name": "FUN_0019b3d0",
+      "source": "src/functions/0019b3d0.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 52/56"
+    },
+    {
+      "addr": "0x001BCF58",
+      "size": 88,
+      "name": "FUN_001bcf58",
+      "source": "src/functions/001bcf58.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 88 bytes"
+    },
+    {
+      "addr": "0x0020E280",
+      "size": 56,
+      "name": "FUN_0020e280",
+      "source": "src/functions/0020e280.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 56 bytes"
+    },
+    {
+      "addr": "0x001CFCC8",
+      "size": 56,
+      "name": "FUN_001cfcc8",
+      "source": "src/functions/001cfcc8.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 56 bytes"
+    },
+    {
+      "addr": "0x00113268",
+      "size": 436,
+      "name": "FUN_00113268",
+      "source": "src/functions/00113268.c",
+      "g": 8,
+      "status": "matched",
+      "note": "M2.6 late-match: core 436/440"
+    },
+    {
+      "addr": "0x001275A0",
+      "size": 2156,
+      "name": "FUN_001275a0",
+      "source": "src/functions/001275a0.c",
+      "g": 8,
+      "status": "matched",
+      "note": "M2.6 late-match: core 2156/2160"
+    },
+    {
+      "addr": "0x00165DA0",
+      "size": 188,
+      "name": "FUN_00165da0",
+      "source": "src/functions/00165da0.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 188/192"
+    },
+    {
+      "addr": "0x00171CC8",
+      "size": 128,
+      "name": "FUN_00171cc8",
+      "source": "src/functions/00171cc8.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 128 bytes"
+    },
+    {
+      "addr": "0x00171D98",
+      "size": 128,
+      "name": "FUN_00171d98",
+      "source": "src/functions/00171d98.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 128 bytes"
+    },
+    {
+      "addr": "0x00171E18",
+      "size": 128,
+      "name": "FUN_00171e18",
+      "source": "src/functions/00171e18.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 128 bytes"
+    },
+    {
+      "addr": "0x00172298",
+      "size": 128,
+      "name": "FUN_00172298",
+      "source": "src/functions/00172298.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 128 bytes"
+    },
+    {
+      "addr": "0x00172318",
+      "size": 128,
+      "name": "FUN_00172318",
+      "source": "src/functions/00172318.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 128 bytes"
+    },
+    {
+      "addr": "0x00172398",
+      "size": 128,
+      "name": "FUN_00172398",
+      "source": "src/functions/00172398.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 128 bytes"
+    },
+    {
+      "addr": "0x00172FC0",
+      "size": 172,
+      "name": "FUN_00172fc0",
+      "source": "src/functions/00172fc0.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 172/176"
+    },
+    {
+      "addr": "0x00173070",
+      "size": 172,
+      "name": "FUN_00173070",
+      "source": "src/functions/00173070.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 172/176"
+    },
+    {
+      "addr": "0x00173120",
+      "size": 172,
+      "name": "FUN_00173120",
+      "source": "src/functions/00173120.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 172/176"
+    },
+    {
+      "addr": "0x00173448",
+      "size": 172,
+      "name": "FUN_00173448",
+      "source": "src/functions/00173448.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 172/176"
+    },
+    {
+      "addr": "0x001734F8",
+      "size": 172,
+      "name": "FUN_001734f8",
+      "source": "src/functions/001734f8.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 172/176"
+    },
+    {
+      "addr": "0x001735A8",
+      "size": 172,
+      "name": "FUN_001735a8",
+      "source": "src/functions/001735a8.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 172/176"
+    },
+    {
+      "addr": "0x00177BE8",
+      "size": 60,
+      "name": "FUN_00177be8",
+      "source": "src/functions/00177be8.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 60/64"
+    },
+    {
+      "addr": "0x00177C38",
+      "size": 100,
+      "name": "FUN_00177c38",
+      "source": "src/functions/00177c38.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 100/104"
+    },
+    {
+      "addr": "0x00178080",
+      "size": 940,
+      "name": "FUN_00178080",
+      "source": "src/functions/00178080.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 940/944"
+    },
+    {
+      "addr": "0x0017ACB8",
+      "size": 1120,
+      "name": "FUN_0017acb8",
+      "source": "src/functions/0017acb8.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 1120 bytes"
+    },
+    {
+      "addr": "0x00208718",
+      "size": 56,
+      "name": "FUN_00208718",
+      "source": "src/functions/00208718.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 56 bytes"
+    },
+    {
+      "addr": "0x0017A618",
+      "size": 596,
+      "name": "FUN_0017a618",
+      "source": "src/functions/0017a618.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 596/600"
+    },
+    {
+      "addr": "0x0017B858",
+      "size": 1496,
+      "name": "FUN_0017b858",
+      "source": "src/functions/0017b858.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 1496 bytes"
+    },
+    {
+      "addr": "0x0017C2B0",
+      "size": 1268,
+      "name": "FUN_0017c2b0",
+      "source": "src/functions/0017c2b0.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 1268/1272"
+    },
+    {
+      "addr": "0x0017CB18",
+      "size": 1364,
+      "name": "FUN_0017cb18",
+      "source": "src/functions/0017cb18.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 1364/1368"
+    },
+    {
+      "addr": "0x0017F710",
+      "size": 84,
+      "name": "FUN_0017f710",
+      "source": "src/functions/0017f710.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 84/88"
+    },
+    {
+      "addr": "0x0017F7C8",
+      "size": 88,
+      "name": "FUN_0017f7c8",
+      "source": "src/functions/0017f7c8.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 88 bytes"
+    },
+    {
+      "addr": "0x001827C0",
+      "size": 144,
+      "name": "FUN_001827c0",
+      "source": "src/functions/001827c0.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 144 bytes"
+    },
+    {
+      "addr": "0x00182850",
+      "size": 156,
+      "name": "FUN_00182850",
+      "source": "src/functions/00182850.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 156/160"
+    },
+    {
+      "addr": "0x00182D98",
+      "size": 144,
+      "name": "FUN_00182d98",
+      "source": "src/functions/00182d98.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 144 bytes"
+    },
+    {
+      "addr": "0x00182E28",
+      "size": 136,
+      "name": "FUN_00182e28",
+      "source": "src/functions/00182e28.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 136 bytes"
+    },
+    {
+      "addr": "0x00184DF8",
+      "size": 1132,
+      "name": "FUN_00184df8",
+      "source": "src/functions/00184df8.c",
+      "g": 8,
+      "status": "matched",
+      "note": "M2.6 late-match: core 1132/1136"
+    },
+    {
+      "addr": "0x00185C08",
+      "size": 116,
+      "name": "FUN_00185c08",
+      "source": "src/functions/00185c08.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 116/120"
+    },
+    {
+      "addr": "0x001860C8",
+      "size": 144,
+      "name": "FUN_001860c8",
+      "source": "src/functions/001860c8.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 144 bytes"
+    },
+    {
+      "addr": "0x00186158",
+      "size": 124,
+      "name": "FUN_00186158",
+      "source": "src/functions/00186158.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 124/128"
+    },
+    {
+      "addr": "0x0018F390",
+      "size": 2008,
+      "name": "FUN_0018f390",
+      "source": "src/functions/0018f390.c",
+      "g": 8,
+      "status": "matched",
+      "note": "M2.6 late-match: 2008 bytes"
+    },
+    {
+      "addr": "0x00196050",
+      "size": 2840,
+      "name": "FUN_00196050",
+      "source": "src/functions/00196050.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 2840 bytes"
+    },
+    {
+      "addr": "0x00196B68",
+      "size": 2840,
+      "name": "FUN_00196b68",
+      "source": "src/functions/00196b68.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 2840 bytes"
+    },
+    {
+      "addr": "0x00198930",
+      "size": 2188,
+      "name": "FUN_00198930",
+      "source": "src/functions/00198930.c",
+      "g": 8,
+      "status": "matched",
+      "note": "M2.6 late-match: core 2188/2192"
+    },
+    {
+      "addr": "0x001991C0",
+      "size": 2328,
+      "name": "FUN_001991c0",
+      "source": "src/functions/001991c0.c",
+      "g": 8,
+      "status": "matched",
+      "note": "M2.6 late-match: 2328 bytes"
+    },
+    {
+      "addr": "0x0019DC10",
+      "size": 152,
+      "name": "FUN_0019dc10",
+      "source": "src/functions/0019dc10.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 152 bytes"
+    },
+    {
+      "addr": "0x0019E5B0",
+      "size": 896,
+      "name": "FUN_0019e5b0",
+      "source": "src/functions/0019e5b0.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 896 bytes"
+    },
+    {
+      "addr": "0x0019F1C0",
+      "size": 144,
+      "name": "FUN_0019f1c0",
+      "source": "src/functions/0019f1c0.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 144 bytes"
+    },
+    {
+      "addr": "0x0019F250",
+      "size": 184,
+      "name": "FUN_0019f250",
+      "source": "src/functions/0019f250.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 184 bytes"
+    },
+    {
+      "addr": "0x0019F308",
+      "size": 176,
+      "name": "FUN_0019f308",
+      "source": "src/functions/0019f308.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 176 bytes"
+    },
+    {
+      "addr": "0x0019F4E0",
+      "size": 140,
+      "name": "FUN_0019f4e0",
+      "source": "src/functions/0019f4e0.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 140/144"
+    },
+    {
+      "addr": "0x001AC2E0",
+      "size": 176,
+      "name": "FUN_001ac2e0",
+      "source": "src/functions/001ac2e0.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 176 bytes"
+    },
+    {
+      "addr": "0x001C2C28",
+      "size": 88,
+      "name": "FUN_001c2c28",
+      "source": "src/functions/001c2c28.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 88 bytes"
+    },
+    {
+      "addr": "0x001C3808",
+      "size": 132,
+      "name": "FUN_001c3808",
+      "source": "src/functions/001c3808.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 132/136"
+    },
+    {
+      "addr": "0x001C9E60",
+      "size": 200,
+      "name": "FUN_001c9e60",
+      "source": "src/functions/001c9e60.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 200 bytes"
+    },
+    {
+      "addr": "0x001D4990",
+      "size": 964,
+      "name": "FUN_001d4990",
+      "source": "src/functions/001d4990.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 964/968"
+    },
+    {
+      "addr": "0x001D4D58",
+      "size": 840,
+      "name": "FUN_001d4d58",
+      "source": "src/functions/001d4d58.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 840 bytes"
+    },
+    {
+      "addr": "0x001DBCB8",
+      "size": 104,
+      "name": "FUN_001dbcb8",
+      "source": "src/functions/001dbcb8.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 104 bytes"
+    },
+    {
+      "addr": "0x001DC148",
+      "size": 484,
+      "name": "FUN_001dc148",
+      "source": "src/functions/001dc148.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 484/488"
+    },
+    {
+      "addr": "0x001DC520",
+      "size": 664,
+      "name": "FUN_001dc520",
+      "source": "src/functions/001dc520.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 664 bytes"
+    },
+    {
+      "addr": "0x001DD740",
+      "size": 480,
+      "name": "FUN_001dd740",
+      "source": "src/functions/001dd740.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 480 bytes"
+    },
+    {
+      "addr": "0x001DD920",
+      "size": 740,
+      "name": "FUN_001dd920",
+      "source": "src/functions/001dd920.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 740/744"
+    },
+    {
+      "addr": "0x001DF538",
+      "size": 1312,
+      "name": "FUN_001df538",
+      "source": "src/functions/001df538.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 1312 bytes"
+    },
+    {
+      "addr": "0x001E4C98",
+      "size": 244,
+      "name": "FUN_001e4c98",
+      "source": "src/functions/001e4c98.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 244/248"
+    },
+    {
+      "addr": "0x001E9AC0",
+      "size": 256,
+      "name": "FUN_001e9ac0",
+      "source": "src/functions/001e9ac0.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 256 bytes"
+    },
+    {
+      "addr": "0x001EAB88",
+      "size": 656,
+      "name": "FUN_001eab88",
+      "source": "src/functions/001eab88.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 656 bytes"
+    },
+    {
+      "addr": "0x001EB808",
+      "size": 1780,
+      "name": "FUN_001eb808",
+      "source": "src/functions/001eb808.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 1780/1784"
+    },
+    {
+      "addr": "0x001F1A48",
+      "size": 3692,
+      "name": "FUN_001f1a48",
+      "source": "src/functions/001f1a48.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 3692/3696"
+    },
+    {
+      "addr": "0x001F5F90",
+      "size": 188,
+      "name": "FUN_001f5f90",
+      "source": "src/functions/001f5f90.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 188/192"
+    },
+    {
+      "addr": "0x001F6EB8",
+      "size": 124,
+      "name": "FUN_001f6eb8",
+      "source": "src/functions/001f6eb8.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 124/128"
+    },
+    {
+      "addr": "0x001F7260",
+      "size": 180,
+      "name": "FUN_001f7260",
+      "source": "src/functions/001f7260.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 180/184"
+    },
+    {
+      "addr": "0x001F7318",
+      "size": 164,
+      "name": "FUN_001f7318",
+      "source": "src/functions/001f7318.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 164/168"
+    },
+    {
+      "addr": "0x001FE7E0",
+      "size": 5744,
+      "name": "FUN_001fe7e0",
+      "source": "src/functions/001fe7e0.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 5744 bytes"
+    },
+    {
+      "addr": "0x002000F0",
+      "size": 3212,
+      "name": "FUN_002000f0",
+      "source": "src/functions/002000f0.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 3212/3216"
+    },
+    {
+      "addr": "0x00207550",
+      "size": 3440,
+      "name": "FUN_00207550",
+      "source": "src/functions/00207550.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 3440 bytes"
+    },
+    {
+      "addr": "0x0020FFE0",
+      "size": 692,
+      "name": "FUN_0020ffe0",
+      "source": "src/functions/0020ffe0.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 692/696"
+    },
+    {
+      "addr": "0x00211910",
+      "size": 500,
+      "name": "FUN_00211910",
+      "source": "src/functions/00211910.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 500/1424"
+    },
+    {
+      "addr": "0x001DAF20",
+      "size": 52,
+      "name": "FUN_001daf20",
+      "source": "src/functions/001daf20.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 52/56"
+    },
+    {
+      "addr": "0x001D0C70",
+      "size": 64,
+      "name": "FUN_001d0c70",
+      "source": "src/functions/001d0c70.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: 64 bytes"
+    },
+    {
+      "addr": "0x001EA6D8",
+      "size": 68,
+      "name": "FUN_001ea6d8",
+      "source": "src/functions/001ea6d8.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 68/72"
+    },
+    {
+      "addr": "0x0011D4A8",
+      "size": 76,
+      "name": "FUN_0011d4a8",
+      "source": "src/functions/0011d4a8.c",
+      "g": 8,
+      "status": "matched",
+      "note": "M2.6 late-match: core 76/80"
+    },
+    {
+      "addr": "0x001E4A38",
+      "size": 116,
+      "name": "FUN_001e4a38",
+      "source": "src/functions/001e4a38.c",
+      "g": 0,
+      "status": "matched",
+      "note": "M2.6 late-match: core 116/120"
     }
   ]
 }

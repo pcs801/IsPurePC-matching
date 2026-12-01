@@ -1,9 +1,9 @@
-extern char *FUN_00203708(int a0, int a1);
+extern void *FUN_00203708(char *a0, int a1);
 
-int FUN_00203b58(int a, int b)
+void *FUN_00203b58(char *a0, int a1)
 {
-    char *p = FUN_00203708(a, 1);
-
-    *(int *)(p + 0x14) = b;
-    *(int *)(p + 0x10) = 1;
+    int *p = (int *)FUN_00203708(a0, 1);
+    p[5] = a1;
+    p[4] = 1;
+    return p;
 }

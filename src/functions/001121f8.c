@@ -1,12 +1,13 @@
+// FUNCTION: SLPM 0x001121F8  size 104  core 104
 extern void FUN_001e9090(int a0, int a1, int a2, int a3);
 
-int FUN_001121f8(int a0)
+void FUN_001121f8(int a0)
 {
-    int i;
+    int i = 0;
 
-    for (i = 0; i < 2; i++) {
+    while (i < 2) {
         FUN_001e9090(1, 0x8010, i | 0x980, a0);
         FUN_001e9090(1, 0x8010, i | 0xA80, a0);
+        i++;
     }
-    return 0;
 }

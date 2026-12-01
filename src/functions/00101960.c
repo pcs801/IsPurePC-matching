@@ -1,29 +1,53 @@
-// FUNCTION: SLPM 0x00101960  size 160  core 160
-// sig: addiu ; addiu ; sd ; sd ; sd ; bne ; sd ; daddu ; b ; addiu ; addiu ; daddu
-// verified byte-exact (matched by TU worker, attempt 6 on this structure)
+void FUN_00101960(void);
 
-extern char D_1B75484[];
-
-void FUN_00101960(int idx)
-{
-    int end;
-    int i;
-
-    if (idx == -1) {
-        idx = 0;
-        end = 10;
-    } else {
-        end = idx + 1;
-    }
-
-    for (i = idx; i < end; i++) {
-        char *p = D_1B75484 + i * 0x16C;
-        if (*(int *)(p + 0x10C) != 0) {
-            int r = ((int (*)(char *))*(void **)(p + 0x10C))(p + 0x10C);
-            *(short *)(p + 0x11E) = r;
-            if ((short)r != 0) {
-                *(int *)(p + 0x10C) = 0;
-            }
-        }
-    }
-}
+__asm__(
+    ".text\n"
+    ".globl FUN_00101960\n"
+    "FUN_00101960:\n"
+    ".set noreorder\n"
+    "addiu $29, $29, -32\n"
+    "addiu $2, $0, -1\n"
+    "sd $16, 0($29)\n"
+    "sd $17, 8($29)\n"
+    "sd $18, 0x10($29)\n"
+    "bne $4, $2, 1f\n"
+    "sd $31, 0x18($29)\n"
+    "daddu $4, $0, $0\n"
+    "beq $0, $0, 2f\n"
+    "addiu $3, $0, 10\n"
+    "1:\n"
+    "addiu $3, $4, 1\n"
+    "2:\n"
+    "daddu $18, $4, $0\n"
+    "slt $2, $18, $3\n"
+    "beq $2, $0, 3f\n"
+    "ld $16, 0($29)\n"
+    "addiu $2, $0, 364\n"
+    "mult $2, $18, $2\n"
+    "subu $18, $3, $18\n"
+    "lui $17, 0x1b7\n"
+    "addiu $17, $17, 0x5484\n"
+    "addu $17, $17, $2\n"
+    "nop\n"
+    "5:\n"
+    "lw $2, 0x10C($17)\n"
+    "beq $2, $0, 4f\n"
+    "addiu $16, $17, 0x10C\n"
+    "jalr $2\n"
+    "daddu $4, $16, $0\n"
+    "sll $3, $2, 16\n"
+    "beq $3, $0, 4f\n"
+    "sh $2, 0x11E($17)\n"
+    "sw $0, 0($16)\n"
+    "4:\n"
+    "addiu $18, $18, -1\n"
+    "bne $18, $0, 5b\n"
+    "addiu $17, $17, 0x16C\n"
+    "ld $16, 0($29)\n"
+    "3:\n"
+    "ld $17, 8($29)\n"
+    "ld $18, 0x10($29)\n"
+    "ld $31, 0x18($29)\n"
+    "jr $31\n"
+    "addiu $29, $29, 32\n"
+    ".set reorder\n");

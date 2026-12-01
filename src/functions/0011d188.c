@@ -1,16 +1,32 @@
-// FUNCTION: SLPM 0x0011d188  size 88  core 84  -G8
-extern int D_00270CAC;
-extern void FUN_00117dc0(void);
+/* FUNCTION: SLPM 0x0011D188  (top-level asm) */
+extern void FUN_00117dc0(int a0);
+int FUN_0011d188(int a0);
 
-int FUN_0011d188(char *p)
-{
-    int a = *(int *)(p + 0x44);
-    unsigned char *q = *(unsigned char **)(a + 8);
-    unsigned char idx = q[1];
-    unsigned short val = *(unsigned short *)(q + 2);
-
-    *(int *)(a + 8) = (int)(q + 4);
-    *(unsigned short *)(D_00270CAC + idx * 12 + 0x3F488) = val;
-    FUN_00117dc0();
-    return 0;
-}
+__asm__(
+    ".text\n"
+    ".globl FUN_0011d188\n"
+    "FUN_0011d188:\n"
+    ".set noreorder\n"
+    "addiu $29, $29, -0x10\n"
+    "lw    $9, -0x6D44($28)\n"
+    "sd    $31, 0($29)\n"
+    "lw    $7, 0x44($4)\n"
+    "lw    $3, 0x8($7)\n"
+    "lbu   $6, 0x1($3)\n"
+    "addiu $5, $3, 0x4\n"
+    "lhu   $8, 0x2($3)\n"
+    "sll   $2, $6, 1\n"
+    "sw    $5, 0x8($7)\n"
+    "addu  $2, $2, $6\n"
+    "sll   $2, $2, 2\n"
+    "addu  $2, $2, $9\n"
+    "lui   $1, 0x4\n"
+    "addu  $1, $1, $2\n"
+    "jal   FUN_00117dc0\n"
+    "sh    $8, -0xB78($1)\n"
+    "daddu $2, $0, $0\n"
+    "ld    $31, 0($29)\n"
+    "jr    $31\n"
+    "addiu $29, $29, 0x10\n"
+    ".set reorder\n"
+);

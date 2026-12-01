@@ -1,13 +1,22 @@
-// FUNCTION: SLPM 0x0010DF38  size 56  core 56
-extern int D_00270C08;
-extern int D_00270C2C;
-extern int D_00270C3C;
-extern void FUN_00105af0(void);
-
-void FUN_0010df38(void)
-{
-    D_00270C08++;
-    D_00270C2C++;
-    D_00270C3C++;
-    FUN_00105af0();
-}
+// FUNCTION: SLPM 0x0010DF38  (top-level asm)
+__asm__(
+    ".text\n"
+    ".globl FUN_0010df38\n"
+    "FUN_0010df38:\n"
+    ".set noreorder\n"
+    "lw $2, -0x6DE8($28)\n"
+    "addiu $29, $29, -0x10\n"
+    "sd $31, 0($29)\n"
+    "addiu $2, $2, 1\n"
+    "sw $2, -0x6DE8($28)\n"
+    "ld $31, 0($29)\n"
+    "lw $3, -0x6DC4($28)\n"
+    "addiu $3, $3, 1\n"
+    "sw $3, -0x6DC4($28)\n"
+    "lw $2, -0x6DB4($28)\n"
+    "addiu $2, $2, 1\n"
+    "sw $2, -0x6DB4($28)\n"
+    "j FUN_00105af0\n"
+    "addiu $29, $29, 0x10\n"
+    ".set reorder\n"
+);

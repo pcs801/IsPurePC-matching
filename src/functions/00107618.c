@@ -1,16 +1,48 @@
-// FUNCTION: SLPM 0x00107618
-extern unsigned char D_281580[];
-extern int FUN_001b64c8(int a0, void *a1, int a2);
+void FUN_00107618(void);
 
-void FUN_00107618(void) {
-    int i;
-    for (i = 0; i < 6; i++) {
-        unsigned char *p = D_281580 + i * 0x4E280;
-        unsigned char *q = D_281580 + 0x80 + i * 0x4E280;
-        p[0] = 0;
-        p[1] = 0x80;
-        p[2] = 0;
-        p[3] = 0;
-        *(int *)(p + 4) = FUN_001b64c8(2, q, 0x4B1E4);
-    }
-}
+__asm__(
+    ".text\n"
+    ".globl FUN_00107618\n"
+    "FUN_00107618:\n"
+    ".set noreorder\n"
+    "addiu $29, $29, -64\n"
+    "lui $2, 0x28\n"
+    "sd $19, 0x18($29)\n"
+    "addiu $19, $2, 0x1580\n"
+    "sd $16, 0($29)\n"
+    "sd $31, 0x30($29)\n"
+    "sd $17, 8($29)\n"
+    "daddu $17, $0, $0\n"
+    "sd $18, 0x10($29)\n"
+    "addiu $18, $0, 5\n"
+    "sd $20, 0x20($29)\n"
+    "addiu $20, $19, 0x80\n"
+    "sd $21, 0x28($29)\n"
+    "addiu $21, $0, -128\n"
+    "1:\n"
+    "addu $16, $17, $19\n"
+    "lui $6, 0x4\n"
+    "sb $0, 0($16)\n"
+    "addu $5, $17, $20\n"
+    "sb $21, 1($16)\n"
+    "addiu $4, $0, 2\n"
+    "sb $0, 2($16)\n"
+    "ori $6, $6, 0xb1e4\n"
+    "sb $0, 3($16)\n"
+    "lui $1, 0x4\n"
+    "ori $1, $1, 0xe280\n"
+    "addu $17, $1, $17\n"
+    "jal 0x001b64c8\n"
+    "addiu $18, $18, -1\n"
+    "bgez $18, 1b\n"
+    "sw $2, 4($16)\n"
+    "ld $16, 0($29)\n"
+    "ld $17, 8($29)\n"
+    "ld $18, 0x10($29)\n"
+    "ld $19, 0x18($29)\n"
+    "ld $20, 0x20($29)\n"
+    "ld $21, 0x28($29)\n"
+    "ld $31, 0x30($29)\n"
+    "jr $31\n"
+    "addiu $29, $29, 64\n"
+    ".set reorder\n");

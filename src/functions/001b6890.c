@@ -1,11 +1,30 @@
-extern int FUN_001b6520(int a0, char *a1, int a2);
-extern void FUN_001c55f0(int a0, char *a1, int a2);
-
-int FUN_001b6890(char *p, int b)
-{
-    int r = FUN_001b6520(2, p + 1024, b - 1024);
-
-    if (r != 0)
-        FUN_001c55f0(r, p, 1024);
-    return r;
-}
+// FUNCTION: SLPM 0x001B6890  size 88  core 88  (top-level asm)
+__asm__(
+    ".text\n"
+    ".globl FUN_001b6890\n"
+    "FUN_001b6890:\n"
+    ".set noreorder\n"
+    "addiu $29, $29, -0x20\n"
+    "addiu $6, $5, -0x400\n"
+    "sd $16, 0x0($29)\n"
+    "daddu $16, $4, $0\n"
+    "addiu $5, $16, 0x400\n"
+    "sd $17, 0x8($29)\n"
+    "sd $31, 0x10($29)\n"
+    "jal FUN_001b6520\n"
+    "addiu $4, $0, 0x2\n"
+    "daddu $17, $2, $0\n"
+    "beqz $17, .L001B68D0\n"
+    "daddu $5, $16, $0\n"
+    "daddu $4, $17, $0\n"
+    "jal FUN_001c55f0\n"
+    "addiu $6, $0, 0x400\n"
+    "daddu $2, $17, $0\n"
+    ".L001B68D0:\n"
+    "ld $16, 0x0($29)\n"
+    "ld $17, 0x8($29)\n"
+    "ld $31, 0x10($29)\n"
+    "jr $31\n"
+    "addiu $29, $29, 0x20\n"
+    ".set reorder\n"
+);

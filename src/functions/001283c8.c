@@ -1,21 +1,32 @@
-// FUNCTION: SLPM 0x001283C8  size 88  core 88
-extern int D_00270C68;
+/* FUNCTION: SLPM 0x001283C8  (top-level asm) */
+void FUN_001283c8(void);
 
-void FUN_001283c8(void)
-{
-    char *q = (char *)&D_00270C68;
-    int i;
-
-    q[7] = 0;
-    *(int *)(q + 0x0C) = 0;
-    *(int *)(q + 0x10) = 0;
-    *(int *)(q + 0x14) = 0;
-    *(int *)(q + 0x18) = 0;
-    *(int *)(q + 0x294) = 0;
-    *(int *)(q + 0x290) = 0;
-    for (i = 0; i < 14; i++) {
-        *(int *)(q + 0x24 + i * 0x2C + 4) = 0;
-        *(int *)(q + 0x24 + i * 0x2C + 8) = 0;
-        *(int *)(q + 0x24 + i * 0x2C + 0x0C) = 0;
-    }
-}
+__asm__(
+    ".text\n"
+    ".globl FUN_001283c8\n"
+    "FUN_001283c8:\n"
+    ".set noreorder\n"
+    "lw    $2, -0x6ED8($28)\n"
+    "addiu $5, $0, 0xD\n"
+    "sb    $0, 0x7($2)\n"
+    "addiu $4, $2, 0x24\n"
+    "sw    $0, 0xC($2)\n"
+    "lw    $3, -0x6ED8($28)\n"
+    "sw    $0, 0x10($2)\n"
+    "sw    $0, 0x14($2)\n"
+    "sw    $0, 0x18($2)\n"
+    "sw    $0, 0x294($3)\n"
+    "sw    $0, 0x290($3)\n"
+    "nop\n"
+    ".L1283c8_loop:\n"
+    "addiu $5, $5, -0x1\n"
+    "sw    $0, 0x4($4)\n"
+    "sw    $0, 0x8($4)\n"
+    "sw    $0, 0xC($4)\n"
+    "nop\n"
+    "bgez  $5, .L1283c8_loop\n"
+    "addiu $4, $4, 0x2C\n"
+    "jr    $31\n"
+    "nop\n"
+    ".set reorder\n"
+);

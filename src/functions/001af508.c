@@ -1,17 +1,13 @@
-// FUNCTION: SLPM 0x001AF508  size 48  core 44
-// do-while keeps the real jal for the second call (a bare assignment becomes a sibcall)
-extern void FUN_001af7d0(int);
-extern int FUN_001af540(int);
-extern int FUN_001af7e8(int);
+extern int FUN_1af7d0(int a0);
+extern int FUN_1af540(int a0);
+extern int FUN_1af7e8(void);
 
 int FUN_001af508(int a0)
 {
     int r;
 
-    FUN_001af7d0(a0);
-    r = FUN_001af540(a0);
-    do {
-        r = FUN_001af7e8(r);
-    } while (0);
+    FUN_1af7d0(a0);
+    FUN_1af540(a0);
+    r = FUN_1af7e8();
     return r;
 }

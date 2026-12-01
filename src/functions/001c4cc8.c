@@ -1,5 +1,6 @@
+extern void FUN_001cae20(void);
+extern char D_00236E58[];
 extern char D_00236E68[];
-extern int FUN_001cae20(void);
 
 void FUN_001c4cc8(void)
 {

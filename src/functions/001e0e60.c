@@ -1,12 +1,10 @@
-extern int FUN_001e0f50(int a0);
+// FUNCTION: SLPM 0x001E0E60  size 64  core 64
+extern void FUN_001e0f50(char *p);
 
-void FUN_001e0e60(int a0)
+void FUN_001e0e60(char *p)
 {
-    int s0;
-
-    s0 = a0;
-    FUN_001e0f50(a0);
-    *(long long *)(s0 + 0x50) = 0;
-    *(long long *)(s0 + 0x40) = 0x810000807F;
-    *(long long *)(s0 + 0x30) = 0;
+    FUN_001e0f50(p);
+    *(long long *)(p + 0x30) = 0;
+    *(long long *)(p + 0x40) = 0x810000807F;
+    *(long long *)(p + 0x50) = 0;
 }

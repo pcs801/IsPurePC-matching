@@ -1,12 +1,8 @@
-// FUNCTION: SLPM 0x001282F8  size 48  (MISS 16/44)
-// ROM: v1=*(gp-0x6ED8) ; v1=*(signed char*)(v1+4) ; beqz -> ret0 ; bltz -> ret1 ; slti 4 ; bnez -> ret1 ; ret1
-// Every non-zero path returns 1, so a plain `return c != 0;` is 16 bytes vs the ROM's 44 -
-// the ROM's redundant branches cannot come from a folded C condition (suspect
-// a symbol-boundary / hand-written artifact). Needs a deeper look before retrying.
-
-extern char *D_00270BE0;
+// FUNCTION: SLPM 0x001282F8  size 48
+// gp 修正：ROM 的 lw X,-0x6ED8(gp) 对应 0x002779F0-0x6ED8 = 0x00270B18（原文件误写成 D_00270BE0）。
+extern char *D_00270B18;
 
 int FUN_001282f8(void)
 {
-    return *(signed char *)(D_00270BE0 + 4) != 0;
+    return *(signed char *)(D_00270B18 + 4) != 0;
 }

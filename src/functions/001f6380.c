@@ -1,0 +1,27 @@
+void FUN_001f6380(void);
+
+__asm__(
+    ".text\n"
+    ".globl FUN_001f6380\n"
+    "FUN_001f6380:\n"
+    ".set noreorder\n"
+    "lui $2, 0x25\n"
+    "addiu $29, $29, -16\n"
+    "lw $3, 0x42D0($2)\n"
+    "blez $3, 1f\n"
+    "sd $31, 0($29)\n"
+    "lui $4, 0x27\n"
+    "jal 0x00208450\n"
+    "addiu $4, $4, -0x1D50\n"
+    "1:\n"
+    "lui $8, 0x87\n"
+    "move $4, $0\n"
+    "addiu $8, $8, -0x4668\n"
+    "move $5, $0\n"
+    "move $6, $0\n"
+    "jal 0x001f63c8\n"
+    "addiu $7, $0, 6\n"
+    "ld $31, 0($29)\n"
+    "jr $31\n"
+    "addiu $29, $29, 16\n"
+    ".set reorder\n");

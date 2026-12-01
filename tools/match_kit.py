@@ -65,6 +65,14 @@ def compile_batch(items, tag, verbose=True):
         with open(os.path.join(work, it["key"] + ".c"), "w", newline="\n",
                   encoding="utf-8") as f:
             f.write(it["src"])
+        # t1251: 先删掉上一次的 .o，否则编译失败时 os.path.exists() 会把**旧对象**
+        # 当成这次的结果返回，check-one 就会一直对着旧字节报同样首差。
+        try:
+            _old = _obj_path(tag, it["key"], it["g"])
+            if os.path.exists(_old):
+                os.remove(_old)
+        except OSError:
+            pass
     script = [
         "#!/bin/bash",
         "export LC_ALL=C",
@@ -108,6 +116,16 @@ def compile_batch(items, tag, verbose=True):
             ("  FAILED: " + ",".join(missing[:6])) if missing else ""))
     _tick_compile(items, out)
     return out
+
+
+def compile_error(tag, key):
+    """Return the compiler stderr text captured for this candidate (t1251)."""
+    p = os.path.join(CAND_ROOT, tag, str(key) + ".err")
+    try:
+        with open(p, encoding="utf-8", errors="replace") as f:
+            return f.read()
+    except OSError:
+        return ""
 
 
 def verify_obj(obj, addr, size):

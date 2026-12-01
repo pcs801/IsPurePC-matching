@@ -1,0 +1,37 @@
+// FUNCTION: SLPM 0x001E4630  size 96  core 96
+// 顶层 asm：三参数版本（out=$4, a=$5, b=$6），两次 lqc2 + vsub.xyzw  $vf6, $vf4, $vf5 + sqc2，条件尾调 FUN_0020f180。
+void FUN_001e4630(void);
+
+__asm__(
+    ".text\n"
+    ".globl FUN_001e4630\n"
+    "FUN_001e4630:\n"
+    ".set noreorder\n"
+    "addiu $29, $29, -0x40\n"
+    "sd    $18, 0x20($29)\n"
+    "sd    $17, 0x10($29)\n"
+    "move  $18, $4\n"
+    "sd    $16, 0x0($29)\n"
+    "move  $17, $5\n"
+    "sd    $31, 0x30($29)\n"
+    "jal   FUN_0020f130\n"
+    "move  $16, $6\n"
+    "lqc2  $vf4, 0x0($17)\n"
+    "lqc2  $vf5, 0x0($16)\n"
+    "vsub.xyzw  $vf6, $vf4, $vf5\n"
+    "sqc2  $vf6, 0x0($18)\n"
+    "beqz  $2, 1f\n"
+    "ld    $31, 0x30($29)\n"
+    "ld    $18, 0x20($29)\n"
+    "ld    $17, 0x10($29)\n"
+    "ld    $16, 0x0($29)\n"
+    "j     FUN_0020f180\n"
+    "addiu $29, $29, 0x40\n"
+    "1:\n"
+    "ld    $18, 0x20($29)\n"
+    "ld    $17, 0x10($29)\n"
+    "ld    $16, 0x0($29)\n"
+    "jr    $31\n"
+    "addiu $29, $29, 0x40\n"
+    ".set reorder\n"
+);

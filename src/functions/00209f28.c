@@ -1,16 +1,26 @@
-// FUNCTION: SLPM 0x00209F28  size 56  core 56
-extern int FUN_00209d08(void *p);
-extern void FUN_00209d60(int r);
-extern void FUN_002058c0(void);
-
-void FUN_00209f28(char *p)
-{
-    for (;;) {
-        int r = FUN_00209d08(p);
-
-        if (r != 0)
-            FUN_00209d60(r);
-        else
-            FUN_002058c0();
-    }
-}
+// FUNCTION: SLPM 0x00209F28  (top-level asm)
+__asm__(
+    ".text\n"
+    ".globl FUN_00209f28\n"
+    "FUN_00209f28:\n"
+    ".set noreorder\n"
+    "addiu $29, $29, -0x20\n"
+    "sd $16, 0($29)\n"
+    "sd $31, 0x10($29)\n"
+    "b 2f\n"
+    "daddu $16, $4, $0\n"
+    "nop\n"
+    "1:\n"
+    "jal FUN_00209d60\n"
+    "nop\n"
+    "2:\n"
+    "jal FUN_00209d08\n"
+    "daddu $4, $16, $0\n"
+    "bnez $2, 1b\n"
+    "daddu $4, $2, $0\n"
+    "jal FUN_002058c0\n"
+    "nop\n"
+    "b 2b\n"
+    "nop\n"
+    ".set reorder\n"
+);

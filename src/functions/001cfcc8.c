@@ -1,8 +1,23 @@
-extern int FUN_001b1190(void);
-
-int FUN_001cfcc8(int a0)
-{
-    if (a0 == -1)
-        a0 = FUN_001b1190() != 1 ? 1 : 2;
-    return a0;
-}
+// FUNCTION: SLPM 0x001CFCC8  (top-level asm)
+__asm__(
+    ".text\n"
+    ".globl FUN_001cfcc8\n"
+    "FUN_001cfcc8:\n"
+    ".set noreorder\n"
+    "addiu $29, $29, -0x10\n"
+    "addiu $2, $0, -1\n"
+    "bne $4, $2, 1f\n"
+    "sd $31, 0($29)\n"
+    "jal FUN_001b1190\n"
+    "nop\n"
+    "addiu $3, $0, 1\n"
+    "xor $2, $2, $3\n"
+    "addiu $4, $0, 2\n"
+    "movn $4, $3, $2\n"
+    "1:\n"
+    "ld $31, 0($29)\n"
+    "daddu $2, $4, $0\n"
+    "jr $31\n"
+    "addiu $29, $29, 0x10\n"
+    ".set reorder\n"
+);

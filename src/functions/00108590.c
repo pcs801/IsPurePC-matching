@@ -22,7 +22,7 @@ int FUN_00108590(int a0, int a1)
         if (D_1B741F8[a1] == 6) {
             FUN_0010bed8(D_0026FCC8);
             for (i = 0; i < 5; i++) {
-                if (*(int *)((char *)D_00270AB0 + (a1 + 2) * 4) == i)
+                if (*(int *)((char *)D_00270AB0 + (char *)((a1 + 2) * 4)) == i)
                     FUN_0010bed8(D_0026FCD0);
                 else
                     FUN_0010bed8(D_0026FCD8);

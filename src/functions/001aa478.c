@@ -1,14 +1,27 @@
-// FUNCTION: SLPM 0x001AA478  size 72  core 72
-extern int FUN_001a9ed0(int a0, int a1, int *a2, int a3, int a4);
-
-int FUN_001aa478(int a0, int *a1, int a2, int a3)
-{
-    int r;
-
-    a1[0] = a2;
-    a1[1] = a3;
-    r = FUN_001a9ed0(a0, 3, a1, 8, 4);
-    if (r >= 0)
-        return a1[0];
-    return -0x21E;
-}
+// FUNCTION: SLPM 0x001AA478  (top-level asm: event push)
+__asm__(
+    ".text\n"
+    ".globl FUN_001aa478\n"
+    "FUN_001aa478:\n"
+    ".set noreorder\n"
+    "addiu $29, $29, -0x20\n"
+    "addiu $8, $0, 4\n"
+    "sd $16, 0($29)\n"
+    "daddu $16, $5, $0\n"
+    "sd $31, 0x10($29)\n"
+    "sw $6, 0($16)\n"
+    "addiu $5, $0, 3\n"
+    "sw $7, 4($16)\n"
+    "daddu $6, $16, $0\n"
+    "jal FUN_001a9ed0\n"
+    "addiu $7, $0, 8\n"
+    "bgezl $2, 1f\n"
+    "lw $2, 0($16)\n"
+    "addiu $2, $0, -0x21E\n"
+    "1:\n"
+    "ld $31, 0x10($29)\n"
+    "ld $16, 0($29)\n"
+    "jr $31\n"
+    "addiu $29, $29, 0x20\n"
+    ".set reorder\n"
+);

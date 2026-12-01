@@ -1,9 +1,12 @@
-extern int D_00241AA4;
-extern int FUN_001cb960(void);
+// FUNCTION: SLPM 0x001CBA08  size 64  core 64
+extern char D_00241AA4[];
+extern void FUN_001cb960(void);
 
 void FUN_001cba08(void)
 {
-    if (D_00241AA4 == 0)
+    int *p = (int *)D_00241AA4;
+
+    if (*p == 0)
         FUN_001cb960();
-    D_00241AA4++;
+    *p = *p + 1;
 }

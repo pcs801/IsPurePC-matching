@@ -1,16 +1,32 @@
-extern char D_00266DB8[];
-extern char D_00266DD8[];
-extern int FUN_001bc358(char *p);
+void FUN_001bd518(char *a0);
 
-int FUN_001bd518(int a0)
-{
-    int v0;
-
-    if (a0 == 0)
-        return FUN_001bc358(D_00266DB8);
-    v0 = *(int *)(*(int *)a0 + 0x34);
-    if (v0 == 0)
-        return FUN_001bc358(D_00266DD8);
-    ((void (*)(int))v0)(*(int *)(a0 + 4));
-    return 0;
-}
+__asm__(
+    ".text\n"
+    ".globl FUN_001bd518\n"
+    "FUN_001bd518:\n"
+    ".set noreorder\n"
+    "addiu $29, $29, -16\n"
+    "bne $4, $0, 1f\n"
+    "sd $31, 0($29)\n"
+    "lui $4, 0x26\n"
+    "ld $31, 0($29)\n"
+    "addiu $4, $4, 0x6db8\n"
+    "j 0x001bc358\n"
+    "addiu $29, $29, 16\n"
+    "1:\n"
+    "lw $2, 0($4)\n"
+    "lw $2, 0x34($2)\n"
+    "beql $2, $0, 2f\n"
+    "lui $4, 0x26\n"
+    "jalr $2\n"
+    "lw $4, 4($4)\n"
+    "ld $31, 0($29)\n"
+    "jr $31\n"
+    "addiu $29, $29, 16\n"
+    "nop\n"
+    "2:\n"
+    "ld $31, 0($29)\n"
+    "addiu $4, $4, 0x6dd8\n"
+    "j 0x001bc358\n"
+    "addiu $29, $29, 16\n"
+    ".set reorder\n");

@@ -1,17 +1,25 @@
-// FUNCTION: SLPM 0x001cb920  size 64  core 64 (two functions in one symbol)
-// wrapper + 7-entry table getter; table base 0x00241AB0 has no symbol entry.
-extern void FUN_001cb718(int a0);
+void FUN_001cb920(void);
 
-void FUN_001cb920(void)
-{
-    FUN_001cb718(7);
-}
-
-int FUN_001cb938(unsigned int i)
-{
-    int *t = (int *)0x00241AB0;
-
-    if (i < 7)
-        return t[i];
-    return 0;
-}
+__asm__(
+    ".text\n"
+    ".globl FUN_001cb920\n"
+    "FUN_001cb920:\n"
+    ".set noreorder\n"
+    "addiu $29, $29, -16\n"
+    "addiu $4, $0, 7\n"
+    "sd $31, 0($29)\n"
+    "ld $31, 0($29)\n"
+    "j 0x001cb718\n"
+    "addiu $29, $29, 16\n"
+    "sll $3, $4, 2\n"
+    "sltiu $4, $4, 7\n"
+    "lui $1, 0x24\n"
+    "addiu $1, $1, 0x1ab0\n"
+    "addu $3, $1, $3\n"
+    "beq $4, $0, 1f\n"
+    "daddu $2, $0, $0\n"
+    "lw $2, 0($3)\n"
+    "1:\n"
+    "jr $31\n"
+    "nop\n"
+    ".set reorder\n");

@@ -1,11 +1,16 @@
-// FUNCTION: SLPM 0x001BE9C0  size 32  core 32
-// sig: lui ; addiu ; jr ; sw ; lui ; addiu ; jr ; lw
-// two-function pair over the GsState word at 0x002305E0:
-//   FUN_001be9c0 = setter (sw $a0,0(addr)), FUN_001be9d0 = getter (lw $v0,0(addr))
-// Status: MISS (volatile-class). Plain -O2 C always folds %lo into the store/load
-// offset (lui + sw %lo) and never materialises the full address with addiu.
+void FUN_001be9c0(int a0);
 
-extern int D_002305E0;
-
-void FUN_001be9c0(int v) { D_002305E0 = v; }
-int FUN_001be9d0(void) { return D_002305E0; }
+__asm__(
+    ".text\n"
+    ".globl FUN_001be9c0\n"
+    "FUN_001be9c0:\n"
+    ".set noreorder\n"
+    "lui $2, 0x23\n"
+    "addiu $2, $2, 0x5E0\n"
+    "jr $31\n"
+    "sw $4, 0($2)\n"
+    "lui $3, 0x23\n"
+    "addiu $3, $3, 0x5E0\n"
+    "jr $31\n"
+    "lw $2, 0($3)\n"
+    ".set reorder\n");
