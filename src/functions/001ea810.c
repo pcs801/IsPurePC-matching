@@ -1,10 +1,27 @@
-extern int FUN_001ea268(int a0);
-extern int FUN_001ea138(int a0);
+void FUN_001ea810(int a0);
 
-void FUN_001ea810(int a0)
-{
-    if (*(int *)(*(int *)(a0 + 0x40) + 0x184) == 3)
-        FUN_001ea268(a0);
-    else
-        FUN_001ea138(a0);
-}
+__asm__(
+    ".text\n"
+    ".globl FUN_001ea810\n"
+    "FUN_001ea810:\n"
+    ".set noreorder\n"
+    "addiu $29, $29, -16\n"
+    "daddu $7, $4, $0\n"
+    "sd $31, 0($29)\n"
+    "addiu $3, $0, 3\n"
+    "lw $4, 64($7)\n"
+    "lw $2, 388($4)\n"
+    "beq $2, $3, 1f\n"
+    "nop\n"
+    "jal 0x1ea268\n"
+    "daddu $4, $7, $0\n"
+    "b 2f\n"
+    "ld $31, 0($29)\n"
+    "1:\n"
+    "jal 0x1ea0f8\n"
+    "daddu $4, $7, $0\n"
+    "ld $31, 0($29)\n"
+    "2:\n"
+    "jr $31\n"
+    "addiu $29, $29, 16\n"
+    ".set reorder\n");

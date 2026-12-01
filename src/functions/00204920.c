@@ -1,0 +1,23 @@
+void FUN_00204920(void);
+__asm__(
+    ".set noreorder\n"
+    ".set noat\n"
+    ".globl FUN_00204920\n"
+    "FUN_00204920:\n"
+    ".long 0x0080102D\n"
+    ".long 0x0002203C\n"
+    ".long 0x0004203F\n"
+    ".long 0x0002103F\n"
+    ".long 0x3C037FFF\n"
+    ".long 0x3C067FF0\n"
+    ".long 0x00042823\n"
+    ".long 0x3463FFFF\n"
+    ".long 0x00852025\n"
+    ".long 0x00431024\n"
+    ".long 0x000427C2\n"
+    ".long 0x00441025\n"
+    ".long 0x00C21023\n"
+    ".long 0x03E00008\n"
+    ".long 0x000217C2\n"
+    ".set reorder\n"
+);

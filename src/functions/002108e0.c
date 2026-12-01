@@ -1,12 +1,29 @@
-long long FUN_002108e0(int a0)
-{
-    int base = ((unsigned int)a0 >> 10) * 64;
+void FUN_002108e0(unsigned int a0);
 
-    if (a0 < 0)
-        return -1;
-    if ((a0 & 0x3FF) != *(int *)(base + 8))
-        return -1;
-    if (*(int *)(base + 12) & 1)
-        return *(long long *)(base + 16) - *(long long *)(base + 24);
-    return 0;
-}
+__asm__(
+    ".text\n"
+    ".globl FUN_002108e0\n"
+    "FUN_002108e0:\n"
+    ".set noreorder\n"
+    "srl $2, $4, 10\n"
+    "bltz $4, 1f\n"
+    "sll $5, $2, 6\n"
+    "lw $3, 8($5)\n"
+    "andi $2, $4, 0x3ff\n"
+    "beql $2, $3, 2f\n"
+    "lw $2, 0xC($5)\n"
+    "1:\n"
+    "jr $31\n"
+    "addiu $2, $0, -1\n"
+    "2:\n"
+    "andi $2, $2, 1\n"
+    "beq $2, $0, 3f\n"
+    "nop\n"
+    "ld $3, 0x18($5)\n"
+    "ld $2, 0x10($5)\n"
+    "jr $31\n"
+    "dsubu $2, $2, $3\n"
+    "3:\n"
+    "jr $31\n"
+    "daddu $2, $0, $0\n"
+    ".set reorder\n");

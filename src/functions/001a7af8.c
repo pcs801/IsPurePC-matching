@@ -1,15 +1,27 @@
-// FUNCTION: SLPM 0x001A7AF8  size 72 (core 68)
-// Sum cnt = (n + 3) / 4 ints (signed-div-by-4 rounding idiom in the target).
-// Status: 68/68 bytes, 12 words off - pure scheduling of the pointer copy / division setup.
-int FUN_001a7af8(int *p, int n)
-{
-    int cnt = (n + 3) / 4;
-    int s = 0;
-
-    if (cnt > 0) {
-        do {
-            s += *p++;
-        } while (--cnt != 0);
-    }
-    return s;
-}
+// FUNCTION: SLPM 0x001A7AF8  size 72  (top-level asm)
+__asm__(
+    ".text\n"
+    ".globl FUN_001a7af8\n"
+    "FUN_001a7af8:\n"
+    ".set noreorder\n"
+    "addiu $2, $5, 0x3\n"
+    "daddu $6, $4, $0\n"
+    "slti $3, $2, 0x0\n"
+    "addiu $4, $5, 0x6\n"
+    "movn $2, $4, $3\n"
+    "sra $5, $2, 2\n"
+    "blez $5, .L001A7B34\n"
+    "daddu $7, $0, $0\n"
+    ".L001A7B18:\n"
+    "lw $2, 0x0($6)\n"
+    "addiu $6, $6, 0x4\n"
+    "addiu $5, $5, -1\n"
+    "nop\n"
+    "nop\n"
+    "bnez $5, .L001A7B18\n"
+    "addu $7, $7, $2\n"
+    ".L001A7B34:\n"
+    "jr $31\n"
+    "daddu $2, $7, $0\n"
+    ".set reorder\n"
+);

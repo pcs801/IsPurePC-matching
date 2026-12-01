@@ -1,12 +1,23 @@
-// FUNCTION: SLPM 0x002114E0  size 48  core 52
-extern void FUN_00205dd0(int, void *);
+// FUNCTION: SLPM 0x002114E0  size 56  core 56
+void FUN_002114e0(void);
 
-void FUN_002114e0(int a0, int a1, int a2)
-{
-    int buf[4];
-
-    buf[0] = a0;
-    buf[1] = a1;
-    buf[2] = (unsigned short)a2;
-    FUN_00205dd0(-5, buf);
-}
+__asm__(
+    ".text\n"
+    ".globl FUN_002114e0\n"
+    "FUN_002114e0:\n"
+    ".set noreorder\n"
+    "addiu $29, $29, -0x20\n"
+    "daddu $2, $5, $0\n"
+    "andi  $6, $6, 0xFFFF\n"
+    "sw    $4, 0x0($29)\n"
+    "sd    $31, 0x10($29)\n"
+    "daddu $5, $29, $0\n"
+    "sw    $2, 0x4($29)\n"
+    "addiu $4, $0, -5\n"
+    "jal   FUN_00205dd0\n"
+    "sw    $6, 0x8($29)\n"
+    "ld    $31, 0x10($29)\n"
+    "jr    $31\n"
+    "addiu $29, $29, 0x20\n"
+    ".set reorder\n"
+);

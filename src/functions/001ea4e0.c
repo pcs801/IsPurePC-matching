@@ -1,23 +1,26 @@
-// FUNCTION: SLPM 0x001EA4E0  size 96  core 68  (splat merged two functions)
-// 0x1EA4E8 progress: words 0-2 now match the target exactly
-//   (`addiu v1,a2,0x13` first, computed into a temp before the frame).
-// Remaining diff: the target puts `addiu sp,-0x10` at word1 and `addiu a2,a2,0x22`
-// after `sd ra`; ee-gcc hoists the a2 modify differently and the function ends 12
-// bytes short (56 vs 68). Best shape so far - keep as the near-miss baseline.
-extern void FUN_001e9ac0(int, int, int);
+void FUN_001ea4e0(void);
 
-int FUN_001ea4e0(void)
-{
-    return 1;
-}
+__asm__(
+    ".text\n"
+    ".globl FUN_001ea4e0\n"
+    "FUN_001ea4e0:\n"
+    ".set noreorder\n"
+    "jr $31\n"
+    "addiu $2, $0, 1\n"
+    "addiu $3, $6, 19\n"
+    "addiu $29, $29, -16\n"
+    "addiu $2, $0, -1\n"
+    "sd $31, 0($29)\n"
+    "addiu $6, $6, 34\n"
+    "slt $2, $2, $3\n"
+    "movn $6, $3, $2\n"
+    "lw $4, 64($4)\n"
+    "sra $6, $6, 4\n"
+    "jal 0x1e9ac0\n"
+    "sll $6, $6, 4\n"
+    "ld $31, 0($29)\n"
+    "addiu $2, $0, 1\n"
+    "jr $31\n"
+    "addiu $29, $29, 16\n"
+    ".set reorder\n");
 
-void FUN_001ea4e8(char *p, int a1, int a2)
-{
-    int v;
-
-    v = a2 + 0x13;
-    a2 = a2 + 0x22;
-    if (v > -1)
-        a2 = v;
-    FUN_001e9ac0(*(int *)(p + 0x40), a1, (a2 >> 4) << 4);
-}

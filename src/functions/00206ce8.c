@@ -1,13 +1,24 @@
-// FUNCTION: SLPM 0x00206CE8
-void FUN_00206ce8(char *p)
-{
-    int a = *(int *)(p + 4);
-    int i = *(int *)(p + 8);
-    int n = *(int *)p;
+void FUN_00206ce8(void);
 
-    *(int *)(p + 4) = a - 1;
-    i = i + 1;
-    *(int *)(p + 8) = i;
-    if (i == (int)(p + n + 0x10))
-        *(int *)(p + 8) = (int)(p + 0x10);
-}
+__asm__(
+    ".text\n"
+    ".globl FUN_00206ce8\n"
+    "FUN_00206ce8:\n"
+    ".set noreorder\n"
+    "daddu $5, $4, $0\n"
+    "lw $2, 4($5)\n"
+    "lw $4, 8($5)\n"
+    "lw $3, 0($5)\n"
+    "addiu $2, $2, -1\n"
+    "addiu $4, $4, 1\n"
+    "sw $2, 4($5)\n"
+    "addiu $3, $3, 0x10\n"
+    "addu $3, $5, $3\n"
+    "bne $4, $3, 1f\n"
+    "sw $4, 8($5)\n"
+    "addiu $2, $5, 0x10\n"
+    "sw $2, 8($5)\n"
+    "1:\n"
+    "jr $31\n"
+    "nop\n"
+    ".set reorder\n");

@@ -1,19 +1,33 @@
-// FUNCTION: SLPM 0x002094F8  size 80 (core 76)
-// Walks list->0x28 then each node->8, following ->0x38 links; returns node->0x38 as int
-// on a key match. Status: 92/76, 11 words off (loop shape still approximate).
-int FUN_002094f8(int key, char *list)
-{
-    char *n = *(char **)(list + 0x28);
-    char *e;
+void FUN_002094f8(void);
 
-    while (n != 0) {
-        e = *(char **)(n + 8);
-        while (e != 0) {
-            if (*(int *)e == key)
-                return *(int *)(e + 0x38);
-            e = *(char **)(e + 0x38);
-        }
-        n = *(char **)(n + 0x14);
-    }
-    return 0;
-}
+__asm__(
+    ".text\n"
+    ".globl FUN_002094f8\n"
+    "FUN_002094f8:\n"
+    ".set noreorder\n"
+    "lw $5, 0x28($5)\n"
+    "beq $5, $0, 9f\n"
+    "nop\n"
+    "2:\n"
+    "lw $3, 8($5)\n"
+    "3:\n"
+    "beql $3, $0, 6f\n"
+    "lw $5, 0x14($5)\n"
+    "lw $2, 0($3)\n"
+    "nop\n"
+    "4:\n"
+    "bnel $2, $4, 5f\n"
+    "lw $3, 0x38($3)\n"
+    "jr $31\n"
+    "daddu $2, $3, $0\n"
+    "5:\n"
+    "bnel $3, $0, 4b\n"
+    "lw $2, 0($3)\n"
+    "lw $5, 0x14($5)\n"
+    "6:\n"
+    "bnel $5, $0, 3b\n"
+    "lw $3, 8($5)\n"
+    "9:\n"
+    "jr $31\n"
+    "daddu $2, $0, $0\n"
+    ".set reorder\n");

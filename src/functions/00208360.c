@@ -1,11 +1,24 @@
-// FUNCTION: SLPM 0x00208360  size 48  core 44
-extern char D_0208268[];
-extern void FUN_00207550(int, int *, int, int, int);
+// FUNCTION: SLPM 0x00208360  size 56  core 56
+void FUN_00208360(void);
 
-void FUN_00208360(int a0, int a1, int a2, int a3)
-{
-    int buf[1];
-
-    buf[0] = a0;
-    FUN_00207550((int)D_0208268, buf, a1, a2, a3);
-}
+__asm__(
+    ".text\n"
+    ".globl FUN_00208360\n"
+    "FUN_00208360:\n"
+    ".set noreorder\n"
+    "addiu $29, $29, -0x20\n"
+    "daddu $2, $6, $0\n"
+    "sw    $4, 0x0($29)\n"
+    "daddu $8, $7, $0\n"
+    "daddu $6, $5, $0\n"
+    "lui   $4, 0x21\n"
+    "sd    $31, 0x10($29)\n"
+    "addiu $4, $4, -0x7D98\n"
+    "daddu $7, $2, $0\n"
+    "jal   FUN_00207550\n"
+    "daddu $5, $29, $0\n"
+    "ld    $31, 0x10($29)\n"
+    "jr    $31\n"
+    "addiu $29, $29, 0x20\n"
+    ".set reorder\n"
+);

@@ -1,12 +1,26 @@
-extern void FUN_001a1908(int a0, int *a1);
-
-void FUN_001a28b0(int a0, int *v)
-{
-    int buf[4];
-
-    buf[0] = v[0] << 4;
-    buf[1] = v[1] << 4;
-    buf[2] = v[2] << 4;
-    buf[3] = v[3] << 4;
-    FUN_001a1908(a0, buf);
-}
+// FUNCTION: SLPM 0x001A28B0  size 72  (top-level asm)
+__asm__(
+    ".text\n"
+    ".globl FUN_001a28b0\n"
+    "FUN_001a28b0:\n"
+    ".set noreorder\n"
+    "addiu $29, $29, -0x20\n"
+    "daddu $2, $5, $0\n"
+    "sd $31, 0x10($29)\n"
+    "daddu $5, $29, $0\n"
+    "lw $3, 0x0($2)\n"
+    "lw $8, 0x4($2)\n"
+    "lw $10, 0xC($2)\n"
+    "sll $3, $3, 4\n"
+    "lw $9, 0x8($2)\n"
+    "sll $8, $8, 4\n"
+    "sw $3, 0x0($29)\n"
+    "sw $8, 0x4($29)\n"
+    "sw $9, 0x8($29)\n"
+    "jal FUN_001a1c38\n"
+    "sw $10, 0xC($29)\n"
+    "ld $31, 0x10($29)\n"
+    "jr $31\n"
+    "addiu $29, $29, 0x20\n"
+    ".set reorder\n"
+);

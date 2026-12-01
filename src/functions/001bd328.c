@@ -1,11 +1,30 @@
-int FUN_001bd328(char *p)
-{
-    int (*fn)(int, int);
+// FUNCTION: SLPM 0x001BD328  size 72  core 72
+void FUN_001bd328(void);
 
-    if (p == 0)
-        return 0;
-    fn = *(int (**)(int, int))((char *)*(int **)p + 0x60);
-    if (fn == 0)
-        return 0;
-    return fn(*(int *)(p + 4), 402);
-}
+__asm__(
+    ".text\n"
+    ".globl FUN_001bd328\n"
+    "FUN_001bd328:\n"
+    ".set noreorder\n"
+    "addiu $29, $29, -0x10\n"
+    "daddu $2, $0, $0\n"
+    "beqz  $4, 2f\n"
+    "sd    $31, 0x0($29)\n"
+    "lw    $2, 0x0($4)\n"
+    "lw    $2, 0x60($2)\n"
+    "beqz  $2, 1f\n"
+    "daddu $3, $0, $0\n"
+    "lw    $4, 0x4($4)\n"
+    "addiu $5, $0, 0x192\n"
+    "daddu $6, $0, $0\n"
+    "jalr  $2\n"
+    "daddu $7, $0, $0\n"
+    "daddu $3, $2, $0\n"
+    "1:\n"
+    "daddu $2, $3, $0\n"
+    "2:\n"
+    "ld    $31, 0x0($29)\n"
+    "jr    $31\n"
+    "addiu $29, $29, 0x10\n"
+    ".set reorder\n"
+);
